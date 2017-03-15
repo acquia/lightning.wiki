@@ -43,13 +43,13 @@ Lightning now defers to the core install system to determine when modules get in
 
 A quick-fix for this is to remove the dependencies from your subprofile.info.yml file, and move them into an install hook in your sub-profile’s install file. For example:
 
-  $modules = [
-    'mymodule',
-    'foo',
-    'bar',
-    // ...
-  ];
+    $modules = [
+      'mymodule',
+      'foo',
+      'bar',
+      // ...
+    ];
 
-  foreach ($modules as $module) {
-    \Drupal::service('module_installer')->install([$module]);
-  }
+    foreach ($modules as $module) {
+      \Drupal::service('module_installer')->install([$module]);
+    }
