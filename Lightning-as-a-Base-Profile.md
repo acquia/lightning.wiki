@@ -6,7 +6,7 @@ If any of the following are true, you should create a sub-profile of Lightning:
 * You want to build a distribution that offloads things like Media, Layout, and Workflow to Lightning.
 * You previously used lightning.extend.yml to accomplish any of the above.
 
-## Generating a new subprofile
+## Generating a new sub-profile
 For simple use cases, where you just want to exclude some of Lightning’s components or include a few of your own, you can use the Lightning-provided sub-profile generator. The generator is also a good starting point for more complex sub-profiles.
 
 To run the generator:
