@@ -32,8 +32,21 @@ Requirements:
 ## Switching an existing site’s install profile from Lightning to a sub-profile
 Generally, there isn't a need to do this once a site is installed. But for some cases, especially where legacy sites are running on the same codebase as new sites, or where the developer wants to take advantage of packaging their modules into a sub-profile, it might be desirable to switch to a sub-profile.
 
-1. Add/update the install_profile in settings.php: $settings['install_profile'] = '[SUB-PROFILE_NAME]';
-2. Run the following command to enable the profile: drush cset core.extension module.[SUB-PROFILE_NAME] 0
+## Switching an existing site’s install profile from Lightning to a sub-profile
+Generally, there isn't a need to do this once a site is installed. But for some cases, especially where legacy sites are running on the same codebase as new sites, or where the developer wants to take advantage of packaging their modules into a sub-profile, it might be desirable to switch to a sub-profile.
+
+1. Add/update the install_profile in settings.php:
+
+    ````
+    $settings['install_profile'] = '[SUB-PROFILE_NAME]';
+    ````
+
+2. Run the following command to enable the profile:
+
+    ````
+    drush cset core.extension module.[SUB-PROFILE_NAME] 0
+    ````
+
 3. If you use CMI/have the core.extension.yml exported, export the updated extension listing to file.
  
 ## Architectural differences
