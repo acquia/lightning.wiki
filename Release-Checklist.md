@@ -10,7 +10,7 @@
 - [ ] Change dependency on lightning_core to HEAD (i.e. `drupal/lightning_core: ^2.0 —> drupal./lightning_core: 2.x-dev`). For Lightning Core, change Drupal core constraint to HEAD (i.e. `drupal/core: ~8.5.0 —> drupal/core: 8.5.x-dev`)
 - [ ] Commit and push "Back to dev".
 
-(OUT OF DATE) Our release checklist:
+### Profile
 
 - [ ] Update all version numbers in our components' info files (`composer release-version 8.x-3.[RELEASE#]`).
 - [ ] Create a new database fixture for this version (`lightning make:fixture --update-from 3.[MINOR].[PREVIOUS_PATCH] 3.[MINOR].[PATCH]`).
