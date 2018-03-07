@@ -1,4 +1,16 @@
-Our release checklist:
+### Components
+
+- [ ] Change the dependency on lightning_core to a tagged release (i.e. `drupal/lightning_core: 2.x-dev —> drupal/lightning_core: ^2.[LATEST_PATCH]`). For Lightning Core, change Drupal core constraint to a tagged release with tilde and three digits (i.e. `drupal/core: 8.5.x-dev —> drupal/core: ~8.5.[LATEST_PATCH]`)
+- [ ] Run `composer update`
+- [ ] Update CHANGELOG, even if it's "No changes since last release."
+- [ ] Make a new fixture based on the previous fixture (`lightning make:fixture --update-from=PREVIOUS`)
+- [ ] Update .travis.yml to test the new fixture, removing the oldest one if there are more than five. Keep the actual fixture file, though.
+- [ ] Commit and push "x.x.x Release".
+- [ ] Once tests pass, tag and make release on drupal.org. Release notes should include the stuff added to CHANGELOG.
+- [ ] Change dependency on lightning_core to HEAD (i.e. `drupal/lightning_core: ^2.0 —> drupal./lightning_core: 2.x-dev`). For Lightning Core, change Drupal core constraint to HEAD (i.e. `drupal/core: ~8.5.0 —> drupal/core: 8.5.x-dev`)
+- [ ] Commit and push "Back to dev".
+
+(OUT OF DATE) Our release checklist:
 
 - [ ] Update all version numbers in our components' info files (`composer release-version 8.x-3.[RELEASE#]`).
 - [ ] Create a new database fixture for this version (`phing memorize -Dversion=2.[MINOR].[PATCH]`).
