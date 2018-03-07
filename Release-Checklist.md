@@ -13,6 +13,7 @@
 ### Profile
 
 - [ ] Update all version numbers in our components' info files (`composer release-version 8.x-3.[RELEASE#]`).
+- [ ] Update version constraints for all components to point to latest tag with caret. E.g.: `drupal/lightning_media: 2.x-dev` --> `drupal/lightning_media: ^2.3`.
 - [ ] Create a new database fixture for this version (`lightning make:fixture --update-from 3.[MINOR].[PREVIOUS_PATCH] 3.[MINOR].[PATCH]`).
 - [ ] Update .travis.yml to test the new fixture, remove the oldest fixture.
 - [ ] Ensure README, UPDATE, and CHANGELOG are current.
