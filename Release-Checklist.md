@@ -13,8 +13,7 @@
 (OUT OF DATE) Our release checklist:
 
 - [ ] Update all version numbers in our components' info files (`composer release-version 8.x-3.[RELEASE#]`).
-- [ ] Create a new database fixture for this version (`phing memorize -Dversion=2.[MINOR].[PATCH]`).
-- [ ] Delete the oldest database fixture.
+- [ ] Create a new database fixture for this version (`lightning make:fixture --update-from 3.[MINOR].[PREVIOUS_PATCH] 3.[MINOR].[PATCH]`).
 - [ ] Update .travis.yml to test the new fixture, remove the oldest fixture.
 - [ ] Ensure README, UPDATE, and CHANGELOG are current.
 - [ ] Ensure there are no outdated dependencies in [dev release on D.O](https://www.drupal.org/project/lightning/releases/8.x-3.x-dev).
