@@ -3,7 +3,7 @@
 - [ ] Change the dependency on lightning_core to a tagged release (i.e. `drupal/lightning_core: 2.x-dev —> drupal/lightning_core: ^2.[LATEST_PATCH]`). For Lightning Core, change Drupal core constraint to a tagged release with tilde and three digits (i.e. `drupal/core: 8.5.x-dev —> drupal/core: ~8.5.[LATEST_PATCH]`)
 - [ ] Run `composer update`
 - [ ] Update CHANGELOG, even if it's "No changes since last release."
-- [ ] Make a new fixture based on the previous fixture (`lightning make:fixture --update-from=PREVIOUS`)
+- [ ] Make a new fixture based on the previous fixture (`lightning make:fixture x.x.x --update-from=PREVIOUS`)
 - [ ] Update .travis.yml to test the new fixture, removing the oldest one if there are more than five. Keep the actual fixture file, though.
 - [ ] Commit and push "x.x.x Release".
 - [ ] Once tests pass, tag and make release on drupal.org. Release notes should include the stuff added to CHANGELOG.
