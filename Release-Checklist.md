@@ -17,7 +17,7 @@
 - [ ] Create a new database fixture for this version (`lightning make:fixture --update-from 3.[MINOR].[PREVIOUS_PATCH] 3.[MINOR].[PATCH]`).
 - [ ] Update .travis.yml to test the new fixture, remove the oldest fixture.
 - [ ] Ensure README, UPDATE, and CHANGELOG are current.
-- [ ] Ensure there are no outdated dependencies in [dev release on D.O](https://www.drupal.org/project/lightning/releases/8.x-3.x-dev).
+- [ ] Ensure there are no outdated dependencies in [dev release on D.O](https://www.drupal.org/project/lightning/releases/8.x-3.x-dev). (This step can be skipped for security releases.)
 - [ ] After release:
   - [ ] Run `composer release-version 8.x-3.x-dev`
   - [ ] Update each of Lightning's components to HEAD. E.g.:
