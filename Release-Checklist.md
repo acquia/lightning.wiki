@@ -7,7 +7,7 @@
 - [ ] Update .travis.yml to test the new fixture, removing the oldest one if there are more than five. Keep the actual fixture file, though.
 - [ ] Commit and push "x.x.x Release".
 - [ ] Once tests pass, tag and make release on drupal.org. Release notes should include the stuff added to CHANGELOG.
-- [ ] Change dependency on lightning_core to HEAD (i.e. `drupal/lightning_core: ^2.0 —> drupal./lightning_core: 2.x-dev`). For Lightning Core, change Drupal core constraint to HEAD (i.e. `drupal/core: ~8.5.0 —> drupal/core: 8.5.x-dev`)
+- [ ] Run `lightning use:dev` to return all dependencies to HEAD.
 - [ ] Commit and push "Back to dev".
 
 ### Profile
@@ -20,10 +20,5 @@
 - [ ] Ensure there are no outdated dependencies in [dev release on D.O](https://www.drupal.org/project/lightning/releases/8.x-3.x-dev). (This step can be skipped for security releases.)
 - [ ] After release:
   - [ ] Run `composer release-version 8.x-3.x-dev`
-  - [ ] Update each of Lightning's components to HEAD. E.g.:
-    
-    ```
-    composer require drupal/lightning_api:1.x-dev drupal/lightning_core:1.x-dev drupal/lightning_layout:1.x-dev drupal/lightning_media:1.x-dev drupal/lightning_workflow:1.x-dev
-    ```   
- 
+  - [ ] Run `lightning use:dev` to return all dependencies to HEAD. 
   - [ ] Make a new commit ("Back to dev")
