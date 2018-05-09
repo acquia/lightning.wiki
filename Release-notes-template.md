@@ -40,5 +40,5 @@
     </li>
 </ol>
 
-<p>For general update instructions see UPDATE.md.</p>
+<p>For general update instructions see <a href="https://github.com/acquia/lightning/blob/8.x-3.x/UPDATE.md">UPDATE.md</a>.</p>
 ```
