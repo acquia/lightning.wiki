@@ -18,6 +18,8 @@
 - [ ] Update .travis.yml to test the new fixture, remove the oldest fixture.
 - [ ] Ensure README, UPDATE, and CHANGELOG are current.
 - [ ] Ensure there are no outdated dependencies in [dev release on D.O](https://www.drupal.org/project/lightning/releases/8.x-3.x-dev). (This step can be skipped for security releases.)
+- [ ] Roll the release. Use the "Release notes template" page of this wiki as the template for the release notes on d.o.
+- [ ] Create a tarball to upload to a new release on GitHub (`./tarball.sh 3.104` will create lightning-8.x-3.104.tar.gz).
 - [ ] After release:
   - [ ] Run `composer release-version 8.x-3.x-dev`
   - [ ] Run `lightning use:dev` to return all dependencies to HEAD. 
