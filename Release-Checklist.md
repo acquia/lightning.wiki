@@ -8,7 +8,7 @@
 - [ ] Commit and push "x.x.x Release".
 - [ ] Once tests pass, tag and make release on drupal.org. Release notes should include the stuff added to CHANGELOG.
 - [ ] Run `lightning use:dev` to return all dependencies to HEAD.
-- [ ] Commit and push "Back to dev".
+- [ ] `git commit -a -m "Back to dev." && git push && git push drupal-org`
 
 ### Profile
 
