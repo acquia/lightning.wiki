@@ -5,7 +5,7 @@
 - [ ] Update CHANGELOG, even if it's "No changes since last release."
 - [ ] Make a new fixture based on the previous fixture (`lightning make:fixture x.x.x`)
 - [ ] Commit and push "x.x.x Release".
-- [ ] Once tests pass, tag and make release on drupal.org. Release notes should include the stuff added to CHANGELOG.
+- [ ] Once tests pass, tag and make release on drupal.org. Generate release notes with `lightning make:change-log`.
 - [ ] Run `lightning use:dev` to return all dependencies to HEAD.
 - [ ] `git commit -a -m "Back to dev." && git push && git push drupal-org`
 
