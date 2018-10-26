@@ -1,6 +1,6 @@
 ### Components
 
-- [ ] Change the dependency on lightning_core to a tagged release (i.e. `drupal/lightning_core: 2.x-dev —> drupal/lightning_core: ^2.[LATEST_PATCH]`). For Lightning Core, change Drupal core constraint to a tagged release with tilde and three digits (i.e. `drupal/core: 8.5.x-dev —> drupal/core: ~8.5.[LATEST_PATCH]`)
+- [ ] Run `lightning use:stable` to change all dependencies to stable releases.
 - [ ] Run `composer update`
 - [ ] Update CHANGELOG, even if it's "No changes since last release."
 - [ ] Make a new fixture based on the previous fixture (`lightning make:fixture x.x.x`)
@@ -12,7 +12,7 @@
 ### Profile
 
 - [ ] Update all version numbers in our components' info files (`composer release-version 8.x-3.[RELEASE#]`).
-- [ ] Update version constraints for all components to point to latest tag with caret. E.g.: `drupal/lightning_media: 2.x-dev` --> `drupal/lightning_media: ^2.3`.
+- [ ] Run `lightning use:stable` to change all dependencies to stable releases. 
 - [ ] Create a new database fixture for this version (`lightning make:fixture x.x.x`).
 - [ ] Ensure README, UPDATE, and CHANGELOG are current.
 - [ ] Ensure there are no outdated dependencies in [dev release on D.O](https://www.drupal.org/project/lightning/releases/8.x-3.x-dev). (This step can be skipped for security releases.)
