@@ -7,6 +7,7 @@
   - [ ] Make sure the project is installed on MySQL.
   - [ ] Run `lightning update x.x.x`, where x.x.x is the previous release.
   - [ ] Switch in to docroot and run `php core/scripts/db-tools.php dump-database-d8-mysql --schema-only='' | gzip -9 > ../tests/fixtures/x.x.x.php.gz` where x.x.x is the new release.
+- [ ] Update travis.yml to test the new fixture.
 - [ ] Commit and push "x.x.x Release".
 - [ ] Once tests pass, tag and make release on drupal.org. Generate release notes with `lightning make:change-log`.
 - [ ] Run `lightning use:dev` to return all dependencies to HEAD.
