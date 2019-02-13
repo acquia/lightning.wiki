@@ -20,7 +20,7 @@
 - [ ] Create a new database fixture for this version (`lightning make:fixture x.x.x`).
 - [ ] Create a new LG ticket as follows:
   - [ ] The ticket should contain a Changelog section which includes all changes from components which have been updated. "Lightning Workflow has been updated to x.x" is *not* sufficient. The details of each change need to be listed. See the [Changelog for 3.0.3](https://github.com/acquia/lightning/blob/8.x-3.x/CHANGELOG.md#303) for a good example.
-  - [ ] The ticket should have the "User-facing changes" select list set to "Yes" which will spawn a DOCs ticket.
+  - [ ] The ticket should have the "User-facing changes" select list set to "Yes" and move the ticket to "In Progress" which will spawn a DOCs ticket.
 - [ ] Ensure README, UPDATE, and CHANGELOG are current.
 - [ ] Ensure there are no outdated dependencies in [dev release on D.O](https://www.drupal.org/project/lightning/releases/8.x-3.x-dev). (This step can be skipped for security releases.)
 - [ ] Roll the release. Use the "Release notes template" page of this wiki as the template for the release notes on d.o.
