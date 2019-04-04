@@ -26,5 +26,5 @@
 - [ ] Create a tarball to upload to a new release on GitHub (`./tarball.sh 3.104` will create lightning-8.x-3.104.tar.gz).
 - [ ] After release:
   - [ ] Run `composer release-version 8.x-3.x-dev`
-  - [ ] Run `lightning use:dev` to return all dependencies to HEAD. 
+  - [ ] Run `lightning use:dev && composer update` to return all dependencies to HEAD. 
   - [ ] Make a new commit ("Back to dev")
