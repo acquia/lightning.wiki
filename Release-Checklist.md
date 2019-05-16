@@ -14,7 +14,7 @@
 
 ### Profile
 
-- [ ] Update all version numbers in our components' info files (`composer release-version 8.x-3.[RELEASE#]`).
+- [ ] Update all version numbers in our components' info files (`composer release-version 8.x-4.[RELEASE#]`).
 - [ ] Run `lightning use:stable` to change all dependencies to stable releases. 
 - [ ] Create a new database fixture for this version (`lightning make:fixture x.x.x`).
 - [ ] Create a new LG ticket as follows:
@@ -25,6 +25,6 @@
 - [ ] Roll the release. Use the "Release notes template" page of this wiki as the template for the release notes on d.o.
 - [ ] Create a tarball to upload to a new release on GitHub (`./tarball.sh 3.104` will create lightning-8.x-3.104.tar.gz).
 - [ ] After release:
-  - [ ] Run `composer release-version 8.x-3.x-dev`
+  - [ ] Run `composer release-version 8.x-4.x-dev`
   - [ ] Run `lightning use:dev && composer update` to return all dependencies to HEAD. 
   - [ ] Make a new commit ("Back to dev")
