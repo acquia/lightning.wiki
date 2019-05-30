@@ -1,6 +1,5 @@
 ### Components
 
-- [ ] Run `lightning use:stable` to change all dependencies to stable releases.
 - [ ] Run `composer update`
 - [ ] Update CHANGELOG, even if it's "No changes since last release."
 - [ ] Make a new fixture based on the previous fixture:
@@ -9,8 +8,6 @@
   - [ ] Switch in to docroot and run `php core/scripts/db-tools.php dump-database-d8-mysql --schema-only='' | gzip -9 > ../tests/fixtures/x.x.x.php.gz` where x.x.x is the new release.
 - [ ] Commit and push "x.x.x Release".
 - [ ] Once tests pass, tag and make release on drupal.org. Generate release notes with `lightning make:change-log`.
-- [ ] Run `lightning use:dev` to return all dependencies to HEAD.
-- [ ] `git commit -a -m "Back to dev." && git push && git push drupal-org`
 
 ### Profile
 
