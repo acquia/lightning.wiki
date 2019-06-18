@@ -4,10 +4,13 @@
 - [ ] Update CHANGELOG, even if it's "No changes since last release."
 - [ ] Make a new fixture based on the previous fixture:
   - [ ] Make sure the project is installed on MySQL.
-  - [ ] Run `lightning update x.x.x`, where x.x.x is the previous release.
-  - [ ] Switch in to docroot and run `php core/scripts/db-tools.php dump-database-d8-mysql --schema-only='' | gzip -9 > ../tests/fixtures/x.x.x.php.gz` where x.x.x is the new release.
+  - [ ] Drop the database with `drush sql:drop -y`.
+  - [ ] In the docroot, run `php core/scripts/db-tools.php import ../tests/fixtures/PREVIOUS_VERSION.php.gz`.
+  - [ ] Run `drush updb -y`.
+  - [ ] Run `drush update:lightning --no-interaction`.
+  - [ ] Run `php core/scripts/db-tools.php dump-database-d8-mysql --schema-only='' | gzip -9 > ../tests/fixtures/x.x.x.php.gz` where x.x.x is the new release.
 - [ ] Commit and push "x.x.x Release".
-- [ ] Once tests pass, tag and make release on drupal.org. Generate release notes with `lightning make:change-log`.
+- [ ] Once tests pass, tag and make release on drupal.org.
 
 ### Profile
 
