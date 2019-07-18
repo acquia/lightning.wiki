@@ -15,7 +15,8 @@
 ### Profile
 
 - [ ] Run `lightning use:stable` to change all dependencies to stable releases. 
-- [ ] Create a new database fixture for this version (`lightning make:fixture x.x.x`).
+- [ ] Check out a new release branch, like so: `git checkout -b release/x.y.z`
+- [ ] Create a new database fixture for this version: `FROM=x.y.z DB_URL=mysql://user:password@server/db ./make-fixture.sh`
 - [ ] Create a new LG ticket as follows:
   - [ ] The ticket should contain a Changelog section which includes all changes from components which have been updated. "Lightning Workflow has been updated to x.x" is *not* sufficient. The details of each change need to be listed. See the [Changelog for 3.0.3](https://github.com/acquia/lightning/blob/8.x-3.x/CHANGELOG.md#303) for a good example.
   - [ ] The ticket should have the "User-facing changes" select list set to "Yes" and move the ticket to "In Progress" which will spawn a DOCs ticket.
