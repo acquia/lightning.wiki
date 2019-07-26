@@ -1,5 +1,7 @@
 First, you need to set up your development environment.
 
+**Note that these instructions won't work on old, unsupported branches of Lightning.** At the time of this writing, that includes the `8.x-1.x` and `8.x-2.x` branches, which have long since reached the end of their lives.
+
 This documentation describes how to set up Lightning (or any of its components) for development on a machine running a Unix-like operating system (e.g., Linux or macOS). We assume that:
 
 * You have Git installed in your PATH. You can confirm this by running `git --version`.
