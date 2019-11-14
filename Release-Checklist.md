@@ -1,4 +1,4 @@
-1. Ensure README.md, UPDATE.md, and CHANGELOG.md are current.
+1. Ensure that README.md and UPDATE.md are current.
 2. Run the automated script to create a release branch: `./release-branch.sh x.y.z`
 
 - [ ] Create a new LG ticket as follows:
