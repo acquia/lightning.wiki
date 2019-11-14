@@ -1,5 +1,5 @@
 1. Ensure that README.md and UPDATE.md are current.
-2. Run the automated script to create a release branch: `DB_URL=mysql://user:password@server/dbname ./release-branch.sh 4.1.0-beta1 4.100-beta1`
+2. Run the automated script to create a release branch: `DB_URL=mysql://user:password@server/dbname ./release-branch.sh 4.1.0-beta1`
 
 Once Travis CI passes the build:
 
