@@ -1,4 +1,5 @@
-1. Ensure that README.md, UPDATE.md, and releases.yml are current.
+1. Ensure that README.md, UPDATE.md, and releases.yml are current. Note that UPDATE.md and releases.yml require an update for every release.
+
 2. Run the automated script to create a release branch: `./release-branch.sh 4.1.0-beta1`
 
 Once Travis CI passes the build:
