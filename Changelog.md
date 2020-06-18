@@ -1,3 +1,126 @@
+## 5.0.0-beta3
+* Security updated Drupal core to 9.0.1.
+
+## 5.0.0-beta2
+* Updated Search API to 1.17. Note that this release includes a backwards compatibility-breaking change; see https://www.drupal.org/node/3138575 for more information.
+* Updated Page Manager to 4.0-beta6.
+
+## 5.0.0-beta1
+* Updated Drupal core to 9.0.0.
+* Ported the `lightning:subprofile` Drupal Console command to Drush. To generate a sub-profile, run `drush generate lightning-subprofile`.
+* Removed the `lightning:version` command. It is no longer needed because Lightning natively uses semantic versioning as of Lightning 5.0.0-alpha1.
+* Added the Pendo module as a dependency.
+* Updated Lightning Media to 4.0-beta1:
+  * Lightning Media now uses the core Media Library module in place of the media browser by default. All media types packaged with Lightning Media now support the core Media Library module out of the box. Media Library is also now the default way of embedding media into WYSIWYG text editors, so Lightning Media no longer has a hard dependency on the Entity Embed module.
+  * Lightning Media Video now uses the core oEmbed system by default and no longer has a hard dependency on the Video Embed Field module. Existing sites are not affected by this change.
+  * Made the Document field required on the Document media type.
+  * Updated the Slick Entity Reference module to 2.0.
+  * Lightning Media no longer includes Libraries API as a dependency.
+  * Updated DropzoneJS to 2.1.
+  * Updated Entity Browser to 2.3.
+
+## 4.1.4
+* Updated Lightning Core to 5.2:
+  * Security updated Drupal core to 8.8.6.
+* Ported the `lightning:subprofile` Drupal Console command to Drush. To generate a sub-profile, run `drush generate lightning-subprofile`.
+
+## 4.1.3
+* Security updated Drupal core to 8.8.4.
+
+## 4.1.2
+* Updated Drupal core to 8.8.2.
+* Fixed stale configuration of front page view created during installation. (GitHub #666)
+
+## 4.1.1
+* Security updated Drupal core to 8.8.1.
+* Claro is now the default administrative theme in new installations of Lightning.
+
+## 4.1.0
+* Updated Lightning Workflow to 3.14:
+  * Made Lightning Workflow compatible any installation profile. (Issue #3089223)
+  * Fixed a bug where Lightning Scheduler's JavaScript libraries were not properly declared as external. (Issue #3089153)
+* Updated Lightning Core to 5.0:
+  * Updated Drupal core to 8.8.0.
+  * Fixed all known deprecations. (Issue #3096212)
+  * Updated Metatag to 1.10.
+  * Updated Pathauto to 1.6.
+  * Fixed an incompatibility between Lightning Page and Lightning Workflow 3.14 and later.
+* Updated Lightning Layout to 2.4:
+  * Fixed an incompatibility between Lightning Landing Page and Lightning Workflow 3.14 and later.
+* Updated Lightning API to 4.4.
+* Updated Lightning Media to 3.14.
+
+## 4.1.0-beta1
+* Updated Lightning Core to 5.0-beta1:
+  * Updated Drupal core to 8.8.0-beta1.
+  * Updated Pathauto to 1.6-alpha1.
+
+## 4.0.5
+* Updated Lightning Workflow to 3.12, which:
+  * Added the Autosave Form and Conflict modules as soft dependencies. (Issue #3060244)
+  * Updated Moderation Sidebar to 1.2.
+  * Added labels to the base fields created by Lightning Scheduler (Issues #3070984 and #3031460)
+  * Added support for Drupal core 8.8.x.
+* Updated Lightning API to 4.3:
+  * Added support for Drupal core 8.8.x.
+  * Updated OpenAPI to 1.0-beta6.
+  * Updated Simple OAuth to 3.16.
+* Updated Lightning Layout to 2.2:
+  * Added support for Drupal core 8.8.x.
+  * Updated Background Image Formatter to 1.10.
+  * Layout Builder Symmetric Translations will only be installed if the site is using the Language module. (Issue #3066811)
+  * Fixed a PHP warning that can occur after a cache clear. (Issue #3068755)
+  * Allow CTools 3.0 or later.
+  * Include the Layout Builder Styles module as a dependency.
+* Updated Lightning Media to 3.13:
+  * Added support for Drupal core 8.8.x.
+  * Updated Entity Embed to 1.0.
+  * Updated Views Infinite Scroll to 1.6.
+  * Updated Entity Browser to 2.2.
+  * Fixed an improperly namespaced dependency in Lightning Media Video's info file.
+* Updated Lightning Workflow to 3.12:
+  * Added support for Drupal core 8.8.x.
+* Fixed a bug which could break certain modules due to Drupal Console services being defined in the wrong place. (Issue #3084092)
+* Added the Redirect, Autosave Form, and Conflict modules.
+* Improved documentation for contributors.
+
+## 4.0.4
+* Updated Lightning Core to 4.5, which:
+  * Security updated Metatag to 1.9.
+  * Fixed a Drupal Console-related error that could appear even if Drupal Console is not installed. (Issue #3007425)
+  * Sorts module version numbers recorded in the lightning_core.versions config by key. (Issue #3050259)
+* Fixed a fatal error that could occur when enabling Devel's profiler.  (Issue #2867829)
+* Many Behat contexts have been deprecated. This should not affect most users of Lightning, but if you are using Lightning's step definitions in your own Behat tests, there may be implications for you. (Issue #3068751)
+
+## 4.0.3
+* Hotfixed a Composer error caused by erroneous configuration shipped with Lightning 4.0.2.
+* Updated Lightning Core to 4.4.0 to hotfix a separate but related Composer error caused by erroneous configuration shipped with Lightning Core 4.3.0.
+
+## 4.0.2
+* Updated Lightning Core to 4.3, which:
+  * Security updated Drupal core to 8.7.5. (SA-CORE-2019-008)
+  * Now allows any version of Acquia Connector to be installed.
+
+## 4.0.1
+* Updated Lightning Media to 3.11, which:
+  * Updated DropzoneJS to 2.0-alpha4.
+  * Updated Entity Embed to 1.0-rc2.
+  * Updated Media Entity Twitter to 2.0-alpha3.
+* Updated Lightning Workflow to 3.7 (no user-facing changes).
+* Updated Lightning Layout to 2.1, which:
+  * Added the Layout Builder Symmetric Translations module to provide basic translation support for landing pages.
+  * Updated Background Image Formatter to 1.9.
+  * Updated Layout Builder Library to 1.0-beta1.
+  * Updated Layout Builder Restrictions to 2.1.
+  * Updated Panels to 4.4.
+* Many changes to internal testing infrastructure, but nothing that should affect users of Lightning.
+
+## 4.0.0
+* Added the Claro administration theme.
+* Security updated Lightning Core to 4.1.0, which updates Drupal core to 8.7.1. (SA-CORE-2019-07)
+* Updated Lightning Layout to 2.0.0, which:
+  * Uses Layout Builder in place of Panels and Panelizer. However, both modules are still shipped with Lightning Layout, allowing you to migrate your layouts to Layout Builder manually as needed. An automated migration path will eventually be introduced, but until then, any Panelizer/Panels layouts you have should continue to work as before. (Issue #2952620)
+
 ## 3.3.1
 * Updated Lightning Core to 4.1, which:
   * Security updated Drupal core to 8.7.1 (SA-CORE-2019-007).
