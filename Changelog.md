@@ -125,6 +125,43 @@
 * Updated Lightning Layout to 2.0.0, which:
   * Uses Layout Builder in place of Panels and Panelizer. However, both modules are still shipped with Lightning Layout, allowing you to migrate your layouts to Layout Builder manually as needed. An automated migration path will eventually be introduced, but until then, any Panelizer/Panels layouts you have should continue to work as before. (Issue #2952620)
 
+## 3.4.4
+* Security updated Drupal core to 8.8.8.
+
+## 3.4.3
+* Updated Lightning Core to 5.2:
+  * Security updated Drupal core to 8.8.6.
+* Ported the `lightning:version` Drupal Console command to Drush.
+* Ported the `lightning:subprofile' Drupal Console command to Drush. To generate a sub-profile, run `drush generate lightning-subprofile`.
+
+## 3.4.2
+* Security updated Drupal core to 8.8.4.
+
+## 3.4.1
+* Security updated Drupal core to 8.8.1.
+
+## 3.4.0
+* Updated Lightning Core to 5.0:
+  * Updated Drupal core to 8.8.0.
+  * Fixed all known deprecations. (Issue #3096212)
+  * Updated Metatag to 1.10.
+  * Updated Pathauto to 1.6.
+
+## 3.3.4
+* Updated Lightning Core to 4.5, which:
+  * Security updated Metatag to 1.9.
+  * Fixed a Drupal Console-related error that could appear even if Drupal Console is not installed. (Issue #3007425)
+  * Sorts module version numbers recorded in the lightning_core.versions config by key. (Issue #3050259)
+
+## 3.3.3
+* Hotfixed a Composer error caused by erroneous configuration shipped with Lightning 3.3.2.
+* Updated Lightning Core to 4.4.0 to hotfix a separate but related Composer error caused by erroneous configuration shipped with Lightning Core 4.3.0.
+
+## 3.3.2
+* Updated Lightning Core to 4.3, which:
+  * Security updated Drupal core to 8.7.5. (SA-CORE-2019-008)
+  * Now allows any version of Acquia Connector to be installed.
+
 ## 3.3.1
 * Updated Lightning Core to 4.1, which:
   * Security updated Drupal core to 8.7.1 (SA-CORE-2019-007).
