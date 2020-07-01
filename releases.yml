@@ -1,4 +1,8 @@
 releases:
+  '5.0.0':
+    drupal_version: 5.0.0
+    has_manual_updates: true
+    update_instructions: 'https://github.com/acquia/lightning/wiki/Update-Instructions#500-beta3-to-500'
   '5.0.0-beta3':
     drupal_version: 5.0.0-beta3
     has_manual_updates: false
