@@ -151,8 +151,11 @@ There are no manual update steps for this version.
 ### 4.0.0 to 4.0.1
 There are no manual update steps for this version.
 
-### 3.3.4 to 4.0.0
-Lightning 4.0.0 includes Lightning Layout 2.0, which uses Layout Builder in place of Panels and Panelizer. However, both modules are still packaged with Lightning Layout, allowing you to migrate your layouts manually to Layout Builder as needed. An automated migration path will eventually be introduced, but until then, any Panelizer/Panels layouts you have should continue to work as before.
+## 3.4.4 to 3.4.5
+There are no manual update steps for this version.
+
+## 3.4.3 to 3.4.4
+There are no manual update steps for this version.
 
 ### 3.4.2 to 3.4.3
 There are no manual update steps for this version.
@@ -162,6 +165,9 @@ There are no manual update steps for this version.
 
 ### 3.4.0 to 3.4.1
 There are no manual update steps for this version.
+
+### 3.3.4 to 4.0.0
+Lightning 4.0.0 includes Lightning Layout 2.0, which uses Layout Builder in place of Panels and Panelizer. However, both modules are still packaged with Lightning Layout, allowing you to migrate your layouts manually to Layout Builder as needed. An automated migration path will eventually be introduced, but until then, any Panelizer/Panels layouts you have should continue to work as before.
 
 ### 3.3.4 to 3.4.0
 There are no manual update steps for this version.
