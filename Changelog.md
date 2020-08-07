@@ -33,6 +33,9 @@
   * Updated DropzoneJS to 2.1.
   * Updated Entity Browser to 2.3.
 
+## 4.1.6
+* Added support for Lightning Media 4.
+
 ## 4.1.5
 * Updated Lightning Layout to 2.6.
 * Security updated Drupal core to 8.8.8.
