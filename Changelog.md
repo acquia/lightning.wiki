@@ -1,3 +1,7 @@
+## 5.0.1
+* Security updated Drupal core to 9.0.6.
+* Updated Inline Entity Form to 1.0-rc7.
+
 ## 5.0.0
 * Updated Lightning API to 4.6:
   * Dropped support for Drupal 8.7.
