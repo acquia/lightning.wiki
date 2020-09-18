@@ -109,7 +109,7 @@ https://www.drupal.org/node/3138575 for more information before updating.
 * This release effectively deprecates Panelizer support in Lightning. Lightning 5 **requires Panelizer 5, which implements a migration path to Layout Builder**. You can do the migration at your own pace; in the interim, existing Panelizer layouts will continue to work, but default layouts will be read-only. More information is available at http://lightning.acquia.com/blog/how-migrate-panelizer-layout-builder.
 * This release **includes Lightning Media 4, which uses the core Media Library module instead of Entity Browser** for certain things (Entity Browser is still used for image fields), and the core oEmbed system instead of Video Embed Field. Video Embed Field is still included to support existing sites, but will be removed as a dependency from Lightning Media 5. (Lightning Media will warn you about this.)
 
-## 4.1.7 to 4.1.7
+## 4.1.6 to 4.1.7
 There are no manual update steps for this version.
 
 ## 4.1.5 to 4.1.6
@@ -155,6 +155,9 @@ There are no manual update steps for this version.
 There are no manual update steps for this version.
 
 ### 4.0.0 to 4.0.1
+There are no manual update steps for this version.
+
+## 3.4.5 to 3.4.6
 There are no manual update steps for this version.
 
 ## 3.4.4 to 3.4.5
