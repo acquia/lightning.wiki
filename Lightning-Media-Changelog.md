@@ -1,3 +1,8 @@
+## 3.18.0
+* Updated Media Entity Instagram to 3.x.
+* Fixed a bug that could occur during requirements checks when updating or installing. (Issue #3168380)
+* Fixed a minor translation bug. (Issue #3168457)
+
 ## 3.17.0
 * Unpinned Slick Carousel and declared a conflict with version 2.1 due to incompatibility with Drupal 8.7.
 * Fixed a bug where Lightning Media would incorrectly modify administrative media views on Drupal 8.8 and up. (Issue #3124149)
