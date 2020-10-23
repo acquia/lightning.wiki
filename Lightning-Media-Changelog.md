@@ -29,6 +29,7 @@
 
 ## 3.18.0
 * Updated Media Entity Instagram to 3.x.
+* Added Composer 2 support.
 * Fixed a bug that could occur during requirements checks when updating or installing. (Issue #3168380)
 * Fixed a minor translation bug. (Issue #3168457)
 
