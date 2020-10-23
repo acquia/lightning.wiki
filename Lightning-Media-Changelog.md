@@ -1,3 +1,32 @@
+## 4.4.0
+* Fixed a bug that could occur when adding Instagram posts in the media browser by URL.
+
+## 4.3.0
+* Updated Media Entity Instagram to 3.0.
+* Added Composer 2 support.
+
+## 4.2.0
+* Fixed errors that could occur when installing Lightning Media Slideshow without any media types. (Issue #3156597)
+* Updated Inline Entity Form to 1.0-rc7.
+
+## 4.1.0
+* Fixed bugs introduced in Lightning Media 4.0 that could occur when updating from very old versions of Lightning.
+* Deprecated the dependency on Views Infinite Scroll. It will *NOT* be included in Lightning Media 5.0, so if you need to continue using it in your project, you will need to add it to your composer.json. For example: `composer require drupal/views_infinite_scroll:^1.6`.
+* The image browser has been split into its own separate view, called "Image Browser". This change will not affect existing sites.
+
+## 4.0.0
+* Lightning Media is now compatible with the Standard installation profile. Existing sites are unaffected by this change.
+* Fixed a bug where the link to bulk upload media would not show up on all displays of the administrative media library. (Issue #3155229)
+
+## 4.0.0-beta1
+* Lightning Media now uses the core Media Library module in place of the media browser by default. All media types packaged with Lightning Media now support the core Media Library module out of the box. Media Library is also now the default way of embedding media into WYSIWYG text editors, so Lightning Media no longer has a hard dependency on the Entity Embed module.
+* Lightning Media Video now uses the core oEmbed system by default and no longer has a hard dependency on the Video Embed Field module. Existing sites are not affected by this change.
+* Made the Document field required on the Document media type.
+* Updated the Slick Entity Reference module to 2.0.
+* Lightning Media no longer includes Libraries API as a dependency.
+* Updated DropzoneJS to 2.1.
+* Updated Entity Browser to 2.3.
+
 ## 3.18.0
 * Updated Media Entity Instagram to 3.x.
 * Fixed a bug that could occur during requirements checks when updating or installing. (Issue #3168380)
