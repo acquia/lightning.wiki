@@ -9,7 +9,7 @@ This page explains how to migrate your site off of the Lightning profile. Once y
 
 ## Uninstall Lightning
 * Ensure that the `lightning_install` utility module is not installed: `drush pm-uninstall lightning_install`.
-* Ensure that your site's root `composer.json` has [cweagans/composer-patches](https://github.com/cweagans/composer-patches) and [composer/installers](https://github.com/composer/installers) in its requirements. If not, add them with `composer require cweagans/composer-patches composer/installers`.
+* Ensure that your site's root `composer.json` has [composer/installers](https://github.com/composer/installers) in its requirements. If not, add it with `composer require composer/installers`.
 * Ensure that the `repositories` section of `composer.json` contains the following two repositories (the repository keys don't matter, but the `type` and `url` values do):
 ```json
 {
@@ -26,3 +26,4 @@ This page explains how to migrate your site off of the Lightning profile. Once y
 }
 ```
 If you used Lightning Project, BLT Project, or Composerize Drupal, these repositories should already be present. But check anyway!
+* Add the Lightning components to your `composer.json`. To do this, look at the `composer.json` that **comes with Lightning itself** -- for example, `docroot/profiles/contrib/lightning/composer.json` (replace `docroot/profiles/contrib/lightning` with the actual path to the Lightning profile in your site). Copy everything in its `require` section to your root `composer.json`. If your root `composer.json` already requires any of these dependencies, it's okay to keep the existing ones.
