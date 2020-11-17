@@ -9,4 +9,4 @@ This page explains how to migrate your site off of the Lightning profile. Once y
 
 ## Uninstall Lightning
 * Ensure that the `lightning_install` utility module is not installed: `drush pm-uninstall lightning_install`.
-* Ensure that your site's root `composer.json` has `cweagans/composer-patches` and `composer/installers` in its requirements. If not, add them with `composer require cweagans/composer-patches composer/installers`.
+* Ensure that your site's root `composer.json` has cweagans/composer-patches and composer/installers in its requirements. If not, add them with `composer require cweagans/composer-patches composer/installers`.
