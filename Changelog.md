@@ -1,3 +1,9 @@
+## 5.0.2
+* Security updated Drupal core to 9.0.8.
+* Updated Lightning Media to 4.4.
+* Added compatibility with Composer 2.
+* Refactored install-time code to reduce or remove dynamic configuration changes.
+
 ## 5.0.1
 * Security updated Drupal core to 9.0.6.
 * Updated Inline Entity Form to 1.0-rc7.
