@@ -160,6 +160,10 @@
 * Updated Lightning Layout to 2.0.0, which:
   * Uses Layout Builder in place of Panels and Panelizer. However, both modules are still shipped with Lightning Layout, allowing you to migrate your layouts to Layout Builder manually as needed. An automated migration path will eventually be introduced, but until then, any Panelizer/Panels layouts you have should continue to work as before. (Issue #2952620)
 
+## 3.4.7
+* Security updated Drupal core to 8.8.11.
+* Added compatibility with Composer 2.
+
 ## 3.4.6
 * Security updated Drupal core to 8.8.10.
 
