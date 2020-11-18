@@ -44,6 +44,10 @@
   * Updated DropzoneJS to 2.1.
   * Updated Entity Browser to 2.3.
 
+## 4.1.8
+* Security updated Drupal core to 8.8.11.
+* Added compatibility with Composer 2.
+
 ## 4.1.7
 * Security updated Drupal core to 8.8.10.
 
