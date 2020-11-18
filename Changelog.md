@@ -1,6 +1,7 @@
 ## 5.0.2
 * Security updated Drupal core to 9.0.8.
-* Updated Lightning Media to 4.4.
+* Updated Lightning Media to 4.4:
+  * Fixed a bug that could occur when adding Instagram posts in the media browser by URL.
 * Added compatibility with Composer 2.
 * Refactored install-time code to reduce or remove dynamic configuration changes.
 
