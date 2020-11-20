@@ -18,3 +18,7 @@ There are two things to note here:
 1. If your Drupal installation is not located in `docroot`, change `docroot` to the actual name of the directory containing Drupal. If Drupal is located in the same directory as the root `composer.json`, you can replace `docroot` with `./`.
 2. If the root `composer.json` already contains some of the requirements listed above, it's okay to keep the existing requirements.
 * Locate the Lightning profile's `composer.json`. It will be in the directory that contains the Lightning profile which, from the Drupal root, is usually `profiles/contrib/lightning` or `profiles/lightning`. Copy everything from its `require` section into your root `composer.json`'s `require` section. As before, it's okay to keep any existing requirements if there are collisions.
+* Switch back to the project root directory (where the root `composer.json` is) and run `composer update`.
+* If you installed the Lightning profile:
+  * TODO
+You do NOT need to do this if you installed a sub-profile of Lightning.
