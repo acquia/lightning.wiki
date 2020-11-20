@@ -22,6 +22,10 @@ There are two things to note here:
 * If you installed the Lightning profile (you can check this with `drush config:get core.extension profile`):
   * Install the Profile Switcher module: `composer require drupal/profile_switcher`.
 You do NOT need to do this if you installed a sub-profile of Lightning.
-* If you installed a sub-profile of Lightning in your site:
-  * TODO
+* If you installed a sub-profile of Lightning in your site, you will need to "flatten" the sub-profile to remove its dependency on Lightning. To do this, copy everything from the Lightning profile's `install` and `themes` lists (found in the info file) into the sub-profile's info file, merging the lists as needed and removing anything that you do NOT want to inherit from Lightning. Finally, delete the `base profile: lightning` line.
+* If you installed a sub-profile of a sub-profile (or even further), you will need to patch Drupal core to add sub-profile support to the installer, *in addition* to the previous step. To do that, examine the Lightning profile's `composer.json` and copy any patch whose name is prefixed with `[subprofile support]` from its `extra.patches` section into your root `composer.json`. It will look something like this (example taken from Lightning 5.0.x):
+```
+TODO
+```
+Additionally, if you installed a sub-profile of a sub-profile of Lightning, you will need to edit the info file of the profile that immediately descends from Lightning (i.e., the profile whose `base profile` is `lightning`), as previously described.
 * In the project root, run `composer remove acquia/lightning`.
