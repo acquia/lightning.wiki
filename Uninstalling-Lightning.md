@@ -20,7 +20,7 @@ There are two things to note here:
 * Locate the Lightning profile's `composer.json`. It will be in the directory that contains the Lightning profile which, from the Drupal root, is usually `profiles/contrib/lightning` or `profiles/lightning`. Copy everything from its `require` section into your root `composer.json`'s `require` section. As before, it's okay to keep any existing requirements if there are collisions.
 * Switch back to the project root directory (where the root `composer.json` is) and run `composer update`.
 * If you installed the Lightning profile (you can check this with `drush config:get core.extension profile`):
-  * TODO
+  * Install the Profile Switcher module: `composer require drupal/profile_switcher`.
 You do NOT need to do this if you installed a sub-profile of Lightning.
 * If you installed a sub-profile of Lightning in your site:
   * TODO
