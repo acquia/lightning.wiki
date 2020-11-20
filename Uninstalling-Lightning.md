@@ -22,3 +22,6 @@ There are two things to note here:
 * If you installed the Lightning profile (you can check this with `drush config:get core.extension profile`):
   * TODO
 You do NOT need to do this if you installed a sub-profile of Lightning.
+* If you installed a sub-profile of Lightning in your site:
+  * TODO
+* In the project root, run `composer remove acquia/lightning`.
