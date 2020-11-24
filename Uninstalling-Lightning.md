@@ -8,7 +8,6 @@ This page explains how to migrate your site off of the Lightning profile. Once y
 * [Drush](https://github.com/drush-ops/drush).
 
 ## Uninstall Lightning
-* Ensure that the `lightning_install` utility module is not installed: `drush pm-uninstall lightning_install`.
 * Locate your site's root `composer.json`. It's normally found in the parent directory above the Drupal root (which is where `index.php` is stored), but it could be also located alongside `index.php` in certain cases, such as if you installed Lightning via Acquia's hosting or via one of our pre-packaged tarballs. Your root `composer.json` will normally contain `acquia/lightning` in its `require` section. Note down its path.
 * Run the following commands:
 ```
@@ -16,9 +15,6 @@ cd path/to/lightning/profile
 composer run configure-project /path/to/project/root/composer.json
 composer update
 ```
-* If you installed the Lightning profile (you can check this with `drush config:get core.extension profile`):
-  * Install the Profile Switcher module: `composer require drupal/profile_switcher`.
-You do NOT need to do this if you installed a sub-profile of Lightning.
 * If you installed a sub-profile of Lightning in your site, you will need to "flatten" the sub-profile to remove its dependency on Lightning. To do this, copy everything from the Lightning profile's `install` and `themes` lists (found in the info file) into the sub-profile's info file, merging the lists as needed and removing anything that you do NOT want to inherit from Lightning. Finally, delete the `base profile: lightning` line.
 * If you installed a sub-profile of a sub-profile (or even further), you will need to patch Drupal core to add sub-profile support to the installer, *in addition* to the previous step. To do that, examine the Lightning profile's `composer.json` and copy any patch whose name is prefixed with `[subprofile support]` from its `extra.patches` section into your root `composer.json`. It will look something like this (example taken from Lightning 5.0.x):
 ```
