@@ -15,5 +15,5 @@ cd path/to/lightning/profile
 composer run configure-project /path/to/project/root/composer.json
 composer update
 ```
-* If you installed a sub-profile of Lightning in your site, you will need to "flatten" the sub-profile to remove its dependency on Lightning. To do this, copy everything from the Lightning profile's `install` and `themes` lists (found in the info file) into the sub-profile's info file, merging the lists as needed and removing anything that you do NOT want to inherit from Lightning. Finally, delete the `base profile: lightning` line.
+* Run the command `drush lightning:decouple-profiles` to remove the Lightning dependency from any Lightning sub-profiles automatically.
 * In the project root, run `composer remove acquia/lightning`.
