@@ -14,8 +14,6 @@ This page explains how to migrate your site off of the Lightning profile. Once y
 4. Locate your site's root `composer.json`. It's normally found in the parent directory above the Drupal root (which is where `index.php` is stored), but it could be also located alongside `index.php` in certain cases, such as if you installed Lightning via Acquia's hosting or via one of our pre-packaged tarballs. Your root `composer.json` will normally contain `acquia/lightning` in its `require` section. Note down its path.
 5. Run the following commands:
 ```
-cd path/to/lightning/profile
-composer run uninstall /path/to/root/composer.json
-cd /path/to/project/root
+composer run uninstall ./composer.json -d path/to/lightning/profile
 composer remove acquia/lightning
 ```
