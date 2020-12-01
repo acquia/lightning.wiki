@@ -8,8 +8,8 @@ This page explains how to migrate your site off of the Lightning profile. Once y
 * [Drush](https://github.com/drush-ops/drush).
 
 ## Uninstall Lightning
-1. Run `drush status --fields install-profile` to determine which installation profile you're using. If it's `lightning`, run `drush switch:profile standard` to switch to the Standard profile.
-2. If you are using a sub-profile of Lightning, run `drush lightning:decouple-profile NAME_OF_SUBPROFILE`, which will rebuild the sub-profile to uncouple it from Lightning. This process will modify its info file and copy several new files from Lightning into its `config` directory. To automatically do this for all Lightning sub-profiles, run `drush lightning:decouple-profiles`.
+1. Run `drush status --fields install-profile` to determine which installation profile you're using. If it's `lightning`, run `drush switch:profile standard` to switch to the Standard profile, then skip to step 3.
+2. If and only if you are using a sub-profile of Lightning, run `drush lightning:decouple-profile NAME_OF_SUBPROFILE`, which will rebuild the sub-profile to uncouple it from Lightning. This process will modify its info file and copy several new files from Lightning into its `config` directory. To automatically do this for all Lightning sub-profiles, run `drush lightning:decouple-profiles`.
 3. Locate your site's root `composer.json`. It's normally found in the parent directory above the Drupal root (which is where `index.php` is stored), but it could be also located alongside `index.php` in certain cases, such as if you installed Lightning via Acquia's hosting or via one of our pre-packaged tarballs. Your root `composer.json` will normally contain `acquia/lightning` in its `require` section. Note down its path.
 4. Run the following commands:
 ```
