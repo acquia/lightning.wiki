@@ -14,6 +14,6 @@ This page explains how to migrate your site off of the Lightning profile. Once y
 * Run the following commands:
 ```
 cd path/to/lightning/profile
-composer run configure-project /path/to/root/composer.json
+composer run uninstall /path/to/root/composer.json
 composer remove acquia/lightning
 ```
