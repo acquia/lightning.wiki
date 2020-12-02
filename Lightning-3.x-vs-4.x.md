@@ -6,6 +6,6 @@ The main difference between Lightning 3 and Lightning 4 is which layout engine t
 
 This split happened because, at the time that Layout Builder became stable (in Drupal core 8.7, supported by Lightning 4.0), there was no migration path from Panelizer to Layout Builder. However, one was developed after Lightning 4.0 was released, and it's included in Lightning 5.
 
-Therefore, Lightning 5 is a "reunification" -- you can update to it from *either* 3.4.x or 4.1.x, and migrate your site from Panelizer to Layout Builder at your own pace. Lightning 5 includes Panelizer for compatibility reasons, but uses Layout Builder as its layout engine. Lightning 6 will drop Panelizer entirely.
+Therefore, Lightning 5 is a "reunification" -- you can update to it from *either* 3.4.x or 4.1.x, and migrate your site from Panelizer to Layout Builder at your own pace. Lightning 5 includes Panelizer for compatibility reasons, but uses Layout Builder as its layout engine.
 
 So when will support for Lightning 3.x and 4.x end? Since both support the last version of Drupal 8, support for them (including security support) will end when Drupal core's support for 8.9 does.
