@@ -1,4 +1,4 @@
-Lightning 3.x and 4.x are developed and supported in parallel. They both support the same versions of Drupal core: for example, Lightning 3.4.x supports Drupal 8.8 and 8.9, and Lightning 4.1.x does too.
+Lightning 3.x and 4.x are developed and supported in parallel. They both support the same versions of Drupal core: for example, Lightning 3.4.x supports Drupal 8.9, and Lightning 4.1.x does too.
 
 So why are there two major versions of Lightning supporting the same versions of core?
 
