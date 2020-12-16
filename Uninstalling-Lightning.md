@@ -16,7 +16,7 @@ This page explains how to migrate your site off of the Lightning profile. Once y
 4. Run `drush status --fields=install-profile` to find out what profile your site is using. If it's `lightning`, run `drush switch:profile standard` to switch to the Standard profile. Otherwise, run `drush pm-uninstall lightning`.
 5. Run `drush pm-uninstall profile_switcher`, then export config and deploy.
 6. At this point, Lightning has been uninstalled from the database, but its code should still present. When you're ready to remove Lightning from your code base, locate your site's root `composer.json`. It's normally found in the parent directory above the Drupal root (which is where `index.php` is stored), but it could be also located alongside `index.php` in certain cases, such as if you installed Lightning via Acquia's hosting or via one of our pre-packaged tarballs. Your root `composer.json` will normally contain `acquia/lightning` in its `require` section. Note its path.
-7. Modify the root `composer.json` so that it is ready to remove Lightning. You can do this automatically with `composer run uninstall $PWD/composer.json -d path/to/lightning/profile`. (TODO: List the needed configuration that gets merged in.) Review the modified `composer.json` and ensure that everything looks right.
+7. Modify the root `composer.json` so that it is ready to remove Lightning. You can do this automatically with `composer run uninstall $PWD/composer.json -d path/to/lightning/profile`. If you'd rather do this manually, see the "Example `composer.json` configuration" section below. Review the modified `composer.json` and ensure that everything looks right.
 8. Remove Lightning from the code base:
 ```
 composer remove acquia/lightning drupal/profile_switcher --no-update
