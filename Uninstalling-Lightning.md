@@ -49,7 +49,7 @@ composer update --with-all-dependencies
         "drupal/search_api": "^1.17"
     },
     "extra": {
-        "composer-exit-on-patch-failure": "true",
+        "composer-exit-on-patch-failure": true,
         "drupal-scaffold": {
             "locations": {
                 "web-root": "docroot/"
