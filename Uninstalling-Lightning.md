@@ -24,3 +24,87 @@ composer update --with-all-dependencies
 ```
 9. If Lightning is still in the code base after this, you probably have a dependency that is requiring it. Run `composer why acquia/lightning` to find the culprit.
 10. Commit changes and deploy.
+
+## Required `composer.json` configuration
+
+### Lightning 5.1.x
+```json
+{
+    "require": {
+        "ext-dom": "*",
+        "cweagans/composer-patches": "^1.7",
+        "drupal/acquia_connector": "^2.0-rc1",
+        "drupal/core": "~9.1.0",
+        "drupal/inline_entity_form": "^1.0-rc7",
+        "drupal/lightning_api": "^4.6",
+        "drupal/lightning_core": "^5",
+        "drupal/lightning_layout": "^2.9",
+        "drupal/lightning_media": "^4.4",
+        "drupal/lightning_workflow": "^3.16",
+        "drupal/page_manager": "^4.0-beta6",
+        "drupal/panelizer": "^5.0-beta3",
+        "drupal/pendo": "^1@alpha",
+        "drupal/profile_switcher": "^1.0-alpha5",
+        "drupal/search_api": "^1.17"
+    },
+    "extra": {
+        "composer-exit-on-patch-failure": "true",
+        "drupal-scaffold": {
+            "locations": {
+                "web-root": "docroot/"
+            }
+        },
+        "enable-patching": true,
+        "installer-paths": {
+            "docroot/core": [
+                "type:drupal-core"
+            ],
+            "docroot/libraries/{$name}": [
+                "type:drupal-library",
+                "type:bower-asset",
+                "type:npm-asset"
+            ],
+            "docroot/modules/contrib/{$name}": [
+                "type:drupal-module"
+            ],
+            "docroot/profiles/contrib/{$name}": [
+                "type:drupal-profile"
+            ],
+            "docroot/themes/contrib/{$name}": [
+                "type:drupal-theme"
+            ]
+        },
+        "installer-types": [
+            "bower-asset",
+            "npm-asset"
+        ],
+        "patchLevel": {
+            "drupal/core": "-p2"
+        },
+        "patches": {
+            "drupal/core": {
+                "2869592 - Disabled update module shouldn't produce a status report warning": "https://www.drupal.org/files/issues/2020-02-07/2869592-remove-update-warning-34.patch",
+                "[subprofile support] 1356276 - Allow profiles to define a base/parent profile and load them in the correct order / 2914389 - Allow profiles to exclude dependencies of their parent": "https://www.drupal.org/files/issues/2020-12-15/3143958-6-subprofile-support-9.1.x.patch",
+                "2031261 - Fix SQLite variable limit": "https://www.drupal.org/files/issues/2020-04-01/2031261-118.patch"
+            }
+        },
+        "patches-ignore": {
+            "drupal/lightning_core": {
+                "drupal/core": {
+                    "2869592 - Disabled update module shouldn't produce a status report warning": "https://www.drupal.org/files/issues/2869592-remove-update-warning-7.patch"
+                }
+            }
+        }
+    },
+    "repositories": {
+        "drupal": {
+            "type": "composer",
+            "url": "https://packages.drupal.org/8"
+        },
+        "assets": {
+            "type": "composer",
+            "url": "https://asset-packagist.org"
+        }
+    }
+}
+```
