@@ -26,7 +26,7 @@ composer update --with-all-dependencies
 10. Commit changes and deploy.
 
 ## Example `composer.json` configuration
-**This section is only relevant if you want to customize your project's `composer.json` yourself**, rather than using our automated script as described above. You will need to merge the appropriate configuration for your major version of Lightning into your project's `composer.json`. This is fairly advanced, and the nuts-and-bolts of how to do it is outside the scope of this documentation. You should only need to do this if your project has special technical needs.
+**This section is only relevant if you want to customize your project's `composer.json` yourself**, rather than using our automated script as described above. You will need to merge the appropriate configuration for your major version of Lightning into your project's `composer.json`. This is fairly advanced, and the nuts-and-bolts of how to do it is outside the scope of this documentation. You should only need to do this if your project has special technical needs. If there any collisions with your project's existing requirements and configuration, it's okay for the existing data to "win".
 
 ### Lightning 5.1.x
 ```json
