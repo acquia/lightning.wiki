@@ -25,7 +25,8 @@ composer update --with-all-dependencies
 9. If Lightning is still in the code base after this, you probably have a dependency that is requiring it. Run `composer why acquia/lightning` to find the culprit.
 10. Commit changes and deploy.
 
-## Required `composer.json` configuration
+## Example `composer.json` configuration
+**This section is only relevant if you want to customize your project's `composer.json` yourself**, rather than using our automated script as described above. You will need to merge the appropriate configuration for your major version of Lightning into your project's `composer.json`. This is fairly advanced, and the nuts-and-bolts of how to do it is outside the scope of this documentation. You should only need to do this if your project has special technical needs.
 
 ### Lightning 5.1.x
 ```json
