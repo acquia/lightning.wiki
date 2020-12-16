@@ -18,12 +18,10 @@ composer run uninstall $PWD/composer.json -d path/to/lightning/profile
 composer update
 ```
 
-1. Update to the latest version of Lightning for your major version line. Specifically:
+1. Update to the latest version of Lightning for your major version line, the way you normally would, following any config export and deployment procedures. Specifically:
   * If you're using Lightning 3, use the latest 3.4.x version.
   * If you're using Lightning 4, use the latest 4.1.x version.
   * If you're using Lightning 5, use the latest 5.1.x version.
-
-Update the way you normally would, including any config exports and deployment procedures.
 2. Decouple any sub-profiles from Lightning. This involves modifying the sub-profiles' info files in-place, and copying default config from Lightning into the sub-profile. You only need to do this for sub-profiles whose immediate parent is Lightning. Sub-sub-profiles do not need to be changed. You can do this automatically for all children of Lightning using `drush lightning:decouple-profiles`. To decouple a single profile, use `drush lightning:decouple-profile NAME_OF_PROFILE`. To preview the changes that will be made, add the `--dry-run` option.
 3. Commit the modified sub-profiles and deploy them.
 4. Run `drush status --fields=install-profile` to find out what profile your site is using. If it is NOT Lightning, skip to step 5. Otherwise, run the following commands to switch to the Standard profile:
