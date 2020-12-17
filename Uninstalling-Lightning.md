@@ -12,7 +12,7 @@ This page explains how to migrate your site off of the Lightning profile. Once y
   * If you're using Lightning 4, use the latest 4.1.x version.
   * If you're using Lightning 5, use the latest 5.1.x version.
 2. Decouple any custom sub-profiles from Lightning. This involves modifying the sub-profiles' info files in-place, and copying default config from Lightning into the sub-profile. You only need to do this for sub-profiles whose immediate parent is Lightning. Sub-sub-profiles do not need to be changed. You can do this automatically for all children of Lightning using `drush lightning:decouple-profiles`. To decouple a single profile, use `drush lightning:decouple-profile NAME_OF_PROFILE`. To preview the changes that will be made, add the `--dry-run` option. 
-3. Commit the modified sub-profiles and deploy them. Note that, if you use sub-profiles stored in separate repositories, you will need to decouple them from Lightning separately, then make sure your project is using the updated, decoupled sub-profiles. (TODO: Explain how to manually decouple a profile.)
+3. Commit the modified sub-profiles and deploy them. Note that, if you use sub-profiles stored in separate repositories, you will need to decouple them from Lightning separately, then make sure your project is using the updated, decoupled sub-profiles. See "Decoupling a sub-profile from Lightning", below, for more information about how to do this.
 4. Run `drush status --fields=install-profile` to find out what profile your site is using. If it's `lightning`, run `drush switch:profile standard` to switch to the Standard profile. Otherwise, run `drush pm-uninstall lightning`.
 5. Run `drush pm-uninstall profile_switcher`, then export config and deploy.
 6. At this point, Lightning has been uninstalled from the database, but its code should still present. When you're ready to remove Lightning from your code base, locate your site's root `composer.json`. It's normally found in the parent directory above the Drupal root (which is where `index.php` is stored), but it could be also located alongside `index.php` in certain cases, such as if you installed Lightning via Acquia's hosting or via one of our pre-packaged tarballs. Your root `composer.json` will normally contain `acquia/lightning` in its `require` section. Note its path.
@@ -108,3 +108,12 @@ composer update --with-all-dependencies
     }
 }
 ```
+
+## Decoupling a sub-profile from Lightning
+This describes how to modify a sub-profile so that it no longer has a dependency on Lightning. This information is provided for reference; you can use the `drush lightning:decouple-profile NAME_OF_PROFILE` command to make these changes automatically.
+
+1. Edit the info file and make the following changes:
+  * Remove the `base profile` key.
+  * Copy the contents of the `install` and `themes` lists from Lightning's info file, into the sub-profile's `install` and `themes` lists. Remove any items from those lists which appear in the sub-profile's `exclude` list.
+  * If the sub-profile has a `dependencies` list, ensure that `lightning` is not in it.
+2. Copy all the files from Lightning's `config/install` and `config/optional` directories into the sub-profile's `config/optional` directory. If any of those files are already overridden by the sub-profile, the sub-profile's versions should "win".
