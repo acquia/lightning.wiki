@@ -26,7 +26,7 @@ composer update --with-all-dependencies
 10. Commit changes and deploy.
 
 ## Example `composer.json` configuration
-**This section is only relevant if you want to customize your project's `composer.json` yourself**, rather than using our automated script as described above. You will need to merge the appropriate configuration for your major version of Lightning into your project's `composer.json`. This is fairly advanced, and the nuts-and-bolts of how to do it is outside the scope of this documentation. You should only need to do this if your project has special technical needs. If there any collisions with your project's existing requirements and configuration, it's okay for the existing data to "win".
+**ADVANCED. This section is only relevant if you want to customize your project's `composer.json` yourself**, rather than using our automated script as described above. You will need to merge the appropriate configuration for your major version of Lightning into your project's `composer.json`. This is fairly advanced, and the nuts-and-bolts of how to do it is outside the scope of this documentation. You should only need to do this if your project has special technical needs. If there any collisions with your project's existing requirements and configuration, it's okay for the existing data to "win".
 
 ### Lightning 5.1.x
 ```json
@@ -267,7 +267,7 @@ composer update --with-all-dependencies
 ```
 
 ## Decoupling a sub-profile from Lightning
-This describes how to modify a sub-profile so that it no longer has a dependency on Lightning. This information is provided for reference; you can use the `drush lightning:decouple-profile NAME_OF_PROFILE` command to make these changes automatically.
+**ADVANCED.** This describes how to manually modify a sub-profile so that it no longer has a dependency on Lightning. This information is provided for reference; you can use the `drush lightning:decouple-profile NAME_OF_PROFILE` command to make these changes automatically.
 
 1. Edit the info file and make the following changes:
   * Remove the `base profile` key.
