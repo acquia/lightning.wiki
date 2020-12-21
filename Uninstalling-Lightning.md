@@ -7,6 +7,8 @@ This page explains how to migrate your site off of the Lightning profile. Once y
 * [Drush](https://github.com/drush-ops/drush) 9.7 or later.
 
 ## Uninstall Lightning
+There are three stages to this process: decoupling sub-profiles, switching to another profile, and physically uninstalling Lightning. You will likely need to deploy changes at least twice. So roll up your sleeves, without further ado...
+
 1. Update to the latest version of Lightning for your major version line, the way you normally would, following any config export and deployment procedures. Specifically:
   * If you're using Lightning 3, use the latest 3.4.x version.
   * If you're using Lightning 4, use the latest 4.1.x version.
