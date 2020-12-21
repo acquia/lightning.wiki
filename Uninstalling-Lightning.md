@@ -14,11 +14,12 @@ This page explains how to migrate your site off of the Lightning profile. Once y
   * If you're using Headless Lightning, use the latest 1.9.x version.
 2. Decouple any custom sub-profiles from Lightning. This involves modifying the sub-profiles' info files in-place, and copying default config from Lightning into the sub-profile. You only need to do this for sub-profiles whose immediate parent is Lightning or Headless Lightning. Sub-sub-profiles do _not_ need to be changed. You can do this automatically for all children of Lightning using `drush lightning:decouple-profiles`. To decouple a single profile, use `drush lightning:decouple-profile NAME_OF_PROFILE`. To preview the changes that will be made, add the `--dry-run` option. 
 3. Commit the modified sub-profiles and deploy them. Note that, if you use sub-profiles stored in separate repositories, you will need to decouple them from Lightning separately, then make sure your project is using the updated, decoupled sub-profiles. See "Decoupling a sub-profile from Lightning", below, for more information about how to do this.
-4. Run `drush status --fields=install-profile` to find out what profile your site is using. If it's `lightning` or `headless_lightning`, run `drush switch:profile standard` to switch to the Standard profile. Otherwise, run `drush pm-uninstall lightning`, or `drush pm-uninstall headless_lightning`, if you're using Headless Lightning.
-5. Run `drush pm-uninstall profile_switcher`, then export config and deploy.
-6. At this point, Lightning has been uninstalled from the database, but its code should still present. When you're ready to remove Lightning from your code base, locate your site's root `composer.json`. It's normally found in the parent directory above the Drupal root (which is where `index.php` is stored), but it could be also located alongside `index.php` in certain cases, such as if you installed Lightning via Acquia's hosting or via one of our pre-packaged tarballs. Your root `composer.json` will normally contain `acquia/lightning` in its `require` section. Note its path.
-7. Modify the root `composer.json` so that it is ready to remove Lightning. You can do this automatically with `composer run uninstall $PWD/composer.json -d path/to/lightning/profile`. If you'd rather do this manually, see the "Example `composer.json` configuration" section below. Review the modified `composer.json` and ensure that everything looks right.
-8. Remove Lightning from the code base:
+4. Run `drush status --fields=install-profile` to find out what profile your site is using. If it's `lightning` or `headless_lightning`, run `drush switch:profile minimal` to switch to the Minimal profile. Otherwise, run `drush pm-uninstall lightning`, or `drush pm-uninstall headless_lightning`, if you're using Headless Lightning.
+5. Run `drush pm-uninstall profile_switcher`.
+6. **STOP.** Breathe...pet a dog, or drink a cup of coffee. And congratulate yourself. You're halfway there -- Lightning's code is still present, but it has been uninstalled from the database. Now would be an excellent time to commit changes and deploy.
+7. When you're ready to remove Lightning from your code base, locate your site's root `composer.json`. It's normally found in the parent directory above the Drupal root (which is where `index.php` is stored), but it could be also located alongside `index.php` in certain cases, such as if you installed Lightning via Acquia's hosting or via one of our pre-packaged tarballs. Your root `composer.json` will normally contain `acquia/lightning` in its `require` section. Note its path.
+8. Modify the root `composer.json` so that it is ready to remove Lightning. You can do this automatically with `composer run uninstall $PWD/composer.json -d path/to/lightning/profile`. If you'd rather do this manually, see the "Example `composer.json` configuration" section below. Review the modified `composer.json` and ensure that everything looks right.
+9. Remove Lightning from the code base:
 ```
 composer remove acquia/lightning drupal/profile_switcher --no-update
 composer update --with-all-dependencies
@@ -28,8 +29,8 @@ If you're using Headless Lightning, use these commands instead:
 composer require acquia/headless_lightning:^2 --no-update
 composer update --with-all-dependencies
 ```
-9. If Lightning is still in the code base after this, you probably have a dependency that is requiring it. Run `composer why acquia/lightning` to find the culprit.
-10. Commit changes and deploy.
+10. If Lightning is still in the code base after this, you probably have a dependency that is requiring it. Run `composer why acquia/lightning` to find the culprit.
+11. Commit changes and deploy.
 
 ## Example `composer.json` configuration
 **ADVANCED. This section is only relevant if you want to customize your project's `composer.json` yourself**, rather than using our automated script as described above. You will need to merge the appropriate configuration for your major version of Lightning into your project's `composer.json`. This is fairly advanced, and the nuts-and-bolts of how to do it is outside the scope of this documentation. You should only need to do this if your project has special technical needs. If there any collisions with your project's existing requirements and configuration, it's okay for the existing data to "win".
