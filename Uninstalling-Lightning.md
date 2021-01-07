@@ -33,18 +33,18 @@ composer update --with-all-dependencies
 ## What is this doing?
 The automated uninstall tool does the following steps, all of which are required to safely uninstall Lightning.
 
-* Confirms that there are no installed modules or themes physically located inside the Lightning profile directory; if there are, Lightning cannot be uninstalled. In most cases, this will not be an issue.
-* Checks if there are any install profiles, in use or not, that use Lightning as their immediate parent (i.e., `base profile`). If so, it modifies them so that they no longer require Lightning. See "Decoupling a sub-profile from Lightning" below for information on how to do this manually.
-* Installs the profile_switcher module.
-* Uses `drush switch:profile` to change the site to the Minimal profile. This modifies the `core.extension` config and the database.
-* Modifies the project-level `composer.json` (the location of which is automatically detected) with the following changes, as seen in "Example `composer.json` configuration" below. Note that existing configuration will be respected as these changes are made:
+* Confirm that there are no installed modules or themes physically located inside the Lightning profile directory; if there are, Lightning cannot be uninstalled. In most cases, this will not be an issue.
+* Check if there are any install profiles, in use or not, that use Lightning as their immediate parent (i.e., `base profile`). If so, it modifies them so that they no longer require Lightning. See "Decoupling a sub-profile from Lightning" below for information on how to do this manually.
+* Install the profile_switcher module.
+* Use `drush switch:profile` to change the site to the Minimal profile. This modifies the `core.extension` config and the database.
+* Modify the project-level `composer.json` (the location of which is automatically detected) with the following changes, as seen in "Example `composer.json` configuration" below. Note that existing configuration should be respected as these changes are made:
   * Ensures that all of Lightning's direct dependencies are added.
   * Ensures that Lightning's required repositories are added.
   * Adds patches that are brought in by Lightning.
   * Ensures that the `cweagans/composer-patches` plugin is configured correctly.
   * Ensures that the `composer/installers` plugin is configured correctly and has all the required paths.
   * Ensures that the `drupal/core-composer-scaffold` plugin, if in use, is configured correctly.
-* Uninstalls profile_switcher.
+* Uninstall profile_switcher.
 
 ## Example `composer.json` configuration
 **ADVANCED. This section is only relevant if you want to customize your project's `composer.json` yourself**, rather than using our automated tool as described above. You will need to merge the appropriate configuration for your major version of Lightning into your project's `composer.json`. This is fairly advanced, and the nuts-and-bolts of how to do it is outside the scope of this documentation. You should only need to do this if your project has special technical needs. If there any collisions with your project's existing requirements and configuration, it's okay for the existing data to "win".
