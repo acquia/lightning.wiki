@@ -14,15 +14,10 @@ There are three stages to this process: decoupling sub-profiles, switching to an
   * If you're using Lightning 4, use the latest 4.1.x version.
   * If you're using Lightning 5, use the latest 5.1.x version.
   * If you're using Headless Lightning, use the latest 1.9.x version.
-2. Decouple any custom sub-profiles from Lightning. This involves modifying the sub-profiles' info files in-place, and copying default config from Lightning into the sub-profile. You only need to do this for sub-profiles whose immediate parent is Lightning or Headless Lightning. Sub-sub-profiles do _not_ need to be changed. You can do this automatically for all children of Lightning using `drush lightning:decouple-profiles`. To decouple a single profile, use `drush lightning:decouple-profile NAME_OF_PROFILE`. To preview the changes that will be made, add the `--dry-run` option. 
-3. Commit the modified sub-profiles and deploy them. Note that, if you use sub-profiles stored in separate repositories, you will need to decouple them from Lightning separately, then make sure your project is using the updated, decoupled sub-profiles. See "Decoupling a sub-profile from Lightning", below, for more information about how to do this.
-4. **If you're using BLT**, edit `blt/blt.yml` and change the `profile` key to `minimal`.
-5. Run `drush status --fields=install-profile` to find out what profile your site is using. If it's `lightning` or `headless_lightning`, run `drush switch:profile minimal` to switch to the Minimal profile. Otherwise, run `drush pm-uninstall lightning`, or `drush pm-uninstall headless_lightning`, if you're using Headless Lightning.
-6. Run `drush pm-uninstall profile_switcher`.
-7. **STOP.** Breathe...pet a dog, or drink a cup of coffee. And congratulate yourself. You're halfway there -- Lightning's code is still present, but it has been uninstalled from the database. Now would be an excellent time to commit changes and deploy.
-8. When you're ready to remove Lightning from your code base, locate your site's root `composer.json`. It's normally found in the parent directory above the Drupal root (which is where `index.php` is stored), but it could be also located alongside `index.php` in certain cases, such as if you installed Lightning via Acquia's hosting or via one of our pre-packaged tarballs. Your root `composer.json` will normally contain `acquia/lightning` in its `require` section. Note its path.
-9. Modify the root `composer.json` so that it is ready to remove Lightning. You can do this automatically with `composer run uninstall $PWD/composer.json -d path/to/lightning/profile`. If you'd rather do this manually, see the "Example `composer.json` configuration" section below. Review the modified `composer.json` and ensure that everything looks right.
-10. Remove Lightning from the code base:
+2. Run `drush pm:uninstall lightning` to use the automated uninstall tool, which will ensure that Lightning can be uninstalled safely by making the necessary code and configuration changes. If you are asked to decouple any sub-profiles of Lightning, accept the offer or see "Decoupling a sub-profile from Lightning" below.
+3. **If you're using BLT**, edit `blt/blt.yml` and change the `profile` key to `minimal`.
+4. Export config, then commit all changes and deploy them to your hosting. At a minimum, you should expect to see changes in your project-level `composer.json` (see "Example `composer.json` configuration" below for more information on this) and `core.extension` config.
+5. Check that everything is still working properly after deployment. If so, you can physically remove Lightning from the code base:
 ```
 composer remove acquia/lightning drupal/profile_switcher --no-update
 composer update --with-all-dependencies
@@ -32,11 +27,11 @@ If you're using Headless Lightning, use these commands instead:
 composer require acquia/headless_lightning:^2 --no-update
 composer update --with-all-dependencies
 ```
-11. If Lightning is still in the code base after this, you probably have a dependency that is requiring it. Run `composer why acquia/lightning` to find the culprit.
-12. Commit changes and deploy.
+6. If Lightning is still physically present after this, you probably have a dependency that is requiring it. Run `composer why acquia/lightning` to find the culprit.
+7. Commit changes and deploy.
 
 ## Example `composer.json` configuration
-**ADVANCED. This section is only relevant if you want to customize your project's `composer.json` yourself**, rather than using our automated script as described above. You will need to merge the appropriate configuration for your major version of Lightning into your project's `composer.json`. This is fairly advanced, and the nuts-and-bolts of how to do it is outside the scope of this documentation. You should only need to do this if your project has special technical needs. If there any collisions with your project's existing requirements and configuration, it's okay for the existing data to "win".
+**ADVANCED. This section is only relevant if you want to customize your project's `composer.json` yourself**, rather than using our automated tool as described above. You will need to merge the appropriate configuration for your major version of Lightning into your project's `composer.json`. This is fairly advanced, and the nuts-and-bolts of how to do it is outside the scope of this documentation. You should only need to do this if your project has special technical needs. If there any collisions with your project's existing requirements and configuration, it's okay for the existing data to "win".
 
 ### Lightning 5.1.x
 ```json
@@ -277,7 +272,7 @@ composer update --with-all-dependencies
 ```
 
 ## Decoupling a sub-profile from Lightning
-**ADVANCED.** This describes how to manually modify a sub-profile so that it no longer has a dependency on Lightning. This information is provided for reference; you can use the `drush lightning:decouple-profile NAME_OF_PROFILE` command to make these changes automatically.
+**ADVANCED.** This describes how to manually modify a sub-profile so that it no longer has a dependency on Lightning. This information is provided for reference; the `drush pm:uninstall lightning` command can make these changes automatically.
 
 1. Edit the info file and make the following changes:
   * Remove the `base profile` key.
