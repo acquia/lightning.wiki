@@ -31,6 +31,8 @@ composer update --with-all-dependencies
 7. Commit changes and deploy.
 
 ## What is this doing?
+The automated uninstall tool does the following steps, all of which are required to safely uninstall Lightning.
+
 * Confirms that there are no installed modules or themes physically located inside the Lightning profile directory; if there are, Lightning cannot be uninstalled. In most cases, this will not be an issue.
 * Checks if there are any install profiles, in use or not, that use Lightning as their immediate parent (i.e., `base profile`). If so, it modifies them so that they no longer require Lightning. See "Decoupling a sub-profile from Lightning" below for information on how to do this manually.
 * Installs the profile_switcher module.
