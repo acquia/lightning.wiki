@@ -28,7 +28,7 @@ composer require acquia/headless_lightning:^2 --no-update
 composer update --with-all-dependencies
 ```
 6. If Lightning is still physically present after this, you probably have a dependency that is requiring it. Run `composer why acquia/lightning` to find the culprit.
-7. Edit the project's `composer.json` and remove any patch whose name is prefixed with "REMOVE WHEN LIGHTNING IS PHYSICALLY UNINSTALLED". Then run `composer update`, commit changes, and deploy.
+7. Final clean-up! Edit the project's `composer.json` and optionally remove any patch whose name is prefixed with "REMOVE WHEN LIGHTNING IS PHYSICALLY UNINSTALLED". Then run `composer update`, commit changes, and deploy.
 
 ## What is this doing?
 The automated uninstall tool does the following steps, all of which are required to safely uninstall Lightning.
