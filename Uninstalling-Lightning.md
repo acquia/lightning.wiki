@@ -28,7 +28,7 @@ composer require acquia/headless_lightning:^2 --no-update
 composer update --with-all-dependencies
 ```
 6. If Lightning is still physically present after this, you probably have a dependency that is requiring it. Run `composer why acquia/lightning` to find the culprit.
-7. Final clean-up! Edit the project's `composer.json` and optionally remove any patch whose name is prefixed with "REMOVE WHEN LIGHTNING IS PHYSICALLY UNINSTALLED". Then run `composer update`, commit changes, and deploy.
+7. Final clean-up! Edit the project's `composer.json` and optionally remove any patch whose name is prefixed with "OPTIONAL". Then run `composer update`, commit changes, and deploy.
 
 ## What is this doing?
 The automated uninstall tool does the following steps, all of which are required to safely uninstall Lightning.
@@ -107,7 +107,7 @@ The automated uninstall tool does the following steps, all of which are required
             "drupal/core": {
                 "2869592 - Disabled update module shouldn't produce a status report warning": "https://www.drupal.org/files/issues/2020-02-07/2869592-remove-update-warning-34.patch",
                 "[subprofile support] 1356276 - Allow profiles to define a base/parent profile and load them in the correct order / 2914389 - Allow profiles to exclude dependencies of their parent": "https://www.drupal.org/files/issues/2020-12-15/3143958-6-subprofile-support-9.1.x.patch",
-                "REMOVE WHEN LIGHTNING IS PHYSICALLY UNINSTALLED: Allow installation profile to be changed from Lightning during config sync": "https://www.drupal.org/files/issues/2021-01-05/3143958-8-change-profile-config-sync-9.1.x.patch"
+                "OPTIONAL: Allow installation profile to be changed from Lightning during config sync": "https://www.drupal.org/files/issues/2021-01-05/3143958-8-change-profile-config-sync-9.1.x.patch"
             }
         },
         "patches-ignore": {
