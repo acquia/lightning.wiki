@@ -6,8 +6,8 @@ This page explains how to migrate your site off of the Lightning profile. Once y
 * Your site must use Composer to manage its code base and dependencies. Most Lightning sites will natively support Composer (including sites created with [Lightning Project](https://github.com/acquia/lightning-project) or [BLT Project](https://github.com/acquia/blt-project); if your site is Composer-ready, you should be able to add modules to your site with: `composer require drupal/MODULENAME`. If your site is NOT Composer-ready, you will need to convert it, using [Composerize Drupal](https://github.com/grasmash/composerize-drupal).
 * [Drush](https://github.com/drush-ops/drush) 9.7 or later.
 
-## Uninstall Lightning
-There are three stages to this process: decoupling sub-profiles, switching to another profile, and physically uninstalling Lightning. You will likely need to deploy changes at least twice. So roll up your sleeves, without further ado...
+## Uninstalling Lightning
+This is the easiest way to uninstall Lightning using our automated uninstall tool. See "What is this doing?" below for more information about what actually happens under the hood.
 
 1. Update to the latest version of Lightning for your major version line, the way you normally would, following any config export and deployment procedures. Specifically:
   * If you're using Lightning 3, use the latest 3.4.x version.
@@ -29,6 +29,9 @@ composer update --with-all-dependencies
 ```
 6. If Lightning is still physically present after this, you probably have a dependency that is requiring it. Run `composer why acquia/lightning` to find the culprit.
 7. Commit changes and deploy.
+
+## What is this doing?
+TODO
 
 ## Example `composer.json` configuration
 **ADVANCED. This section is only relevant if you want to customize your project's `composer.json` yourself**, rather than using our automated tool as described above. You will need to merge the appropriate configuration for your major version of Lightning into your project's `composer.json`. This is fairly advanced, and the nuts-and-bolts of how to do it is outside the scope of this documentation. You should only need to do this if your project has special technical needs. If there any collisions with your project's existing requirements and configuration, it's okay for the existing data to "win".
@@ -90,7 +93,8 @@ composer update --with-all-dependencies
         "patches": {
             "drupal/core": {
                 "2869592 - Disabled update module shouldn't produce a status report warning": "https://www.drupal.org/files/issues/2020-02-07/2869592-remove-update-warning-34.patch",
-                "[subprofile support] 1356276 - Allow profiles to define a base/parent profile and load them in the correct order / 2914389 - Allow profiles to exclude dependencies of their parent": "https://www.drupal.org/files/issues/2020-12-15/3143958-6-subprofile-support-9.1.x.patch"
+                "[subprofile support] 1356276 - Allow profiles to define a base/parent profile and load them in the correct order / 2914389 - Allow profiles to exclude dependencies of their parent": "https://www.drupal.org/files/issues/2020-12-15/3143958-6-subprofile-support-9.1.x.patch",
+                "REMOVE WHEN LIGHTNING IS PHYSICALLY UNINSTALLED: Allow installation profile to be changed from Lightning during config sync": "https://www.drupal.org/files/issues/2021-01-05/3143958-8-change-profile-config-sync-9.1.x.patch"
             }
         },
         "patches-ignore": {
