@@ -14,8 +14,8 @@ This is the easiest way to uninstall Lightning using our automated uninstall too
   * If you're using Lightning 4, use the latest 4.1.x version.
   * If you're using Lightning 5, use the latest 5.1.x version.
   * If you're using Headless Lightning, use the latest 1.9.x version.
-2. Run `drush pm:uninstall lightning` to use the automated uninstall tool, which will ensure that Lightning can be uninstalled safely by making the necessary code and configuration changes. If you are asked to decouple any sub-profiles of Lightning, accept the offer or see "Decoupling a sub-profile from Lightning" below.
-3. **If you're using BLT**, edit `blt/blt.yml` and change the `profile` key to `minimal`.
+2. **If you're using BLT** and `drush status --fields=install-profile` reports that you're using the `lightning` profile, edit `blt/blt.yml` and change the `profile` key to `minimal`.
+3. Run `drush pm:uninstall lightning` to use the automated uninstall tool, which will ensure that Lightning can be uninstalled safely by making the necessary code and configuration changes. It may ask if you want to automatically decouple any sub-profiles of Lightning. You can accept the offer, or see "Decoupling a sub-profile from Lightning" below to do it manually.
 4. Export config, then commit all changes and deploy them to your hosting. At a minimum, you should expect to see changes in your project-level `composer.json` (see "Example `composer.json` configuration" below for more information on this) and `core.extension` config.
 5. Check that everything is still working properly after deployment. If so, you can physically remove Lightning from the code base:
 ```
