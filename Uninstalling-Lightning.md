@@ -34,7 +34,7 @@ composer update --with-all-dependencies
 The automated uninstall tool does the following steps, all of which are required to safely uninstall Lightning.
 
 * Confirm that there are no installed modules or themes physically located inside the Lightning profile directory; if there are, Lightning cannot be uninstalled. In most cases, this will not be an issue.
-* Check if there are any install profiles, in use or not, that use Lightning as their immediate parent (i.e., `base profile`). If so, it modifies them so that they no longer require Lightning. See "Decoupling a sub-profile from Lightning" below for information on how to do this manually.
+* Check if there are any install profiles, in use or not, that use Lightning as their immediate parent (i.e., `base profile`). If so, modify them so that they no longer require Lightning. See "Decoupling a sub-profile from Lightning" below for information on how to do this manually.
 * Install the profile_switcher module.
 * Use `drush switch:profile` to change the site to the Minimal profile. This modifies the `core.extension` config and the database.
 * Modify the project-level `composer.json` (the location of which is automatically detected) with the following changes, as seen in "Example `composer.json` configuration" below. Note that existing configuration should be respected as these changes are made:
