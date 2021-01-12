@@ -22,11 +22,6 @@ This is the easiest way to uninstall Lightning using our automated uninstall too
 composer remove acquia/lightning drupal/profile_switcher --no-update
 composer update --with-all-dependencies
 ```
-If you're using Headless Lightning, use these commands instead:
-```
-composer require acquia/headless_lightning:^2 --no-update
-composer update --with-all-dependencies
-```
 6. If Lightning is still physically present after this, you probably have a dependency that is requiring it. Run `composer why acquia/lightning` to find the culprit.
 7. Final clean-up! Edit the project's `composer.json` and remove any patch whose name is prefixed with "REMOVE" (this is optional; the patches are harmless, but serve no further purpose). Then run `composer update`, commit changes, and deploy.
 
