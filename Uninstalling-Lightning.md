@@ -2,6 +2,12 @@
 
 This page explains how to migrate your site off of the Lightning profile. Once you finish this process, you will no longer be running the Lightning distribution, but you will still be using the individual Lightning components (API, Layout, Media, and Workflow).
 
+* [Prerequisites](#prerequisites)
+* [Uninstalling Lightning)(#uninstalling-lightning)
+* [What is this doing?](#what-is-this-doing)
+* [Example composer.json configuration](#example-composerjson-configuration)
+* [Decoupling a sub-profile from Lightning](#decoupling-a-sub-profile-from-lightning)
+
 ## Prerequisites
 * Your site must use Composer to manage its code base and dependencies. Most Lightning sites will natively support Composer (including sites created with [Lightning Project](https://github.com/acquia/lightning-project) or [BLT Project](https://github.com/acquia/blt-project); if your site is Composer-ready, you should be able to add modules to your site with: `composer require drupal/MODULENAME`. If your site is NOT Composer-ready, you will need to convert it, using [Composerize Drupal](https://github.com/grasmash/composerize-drupal).
 * [Drush](https://github.com/drush-ops/drush) 9.7 or later.
