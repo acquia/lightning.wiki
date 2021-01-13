@@ -3,7 +3,7 @@
 This page explains how to migrate your site off of the Lightning profile. Once you finish this process, you will no longer be running the Lightning distribution, but you will still be using the individual Lightning components (API, Layout, Media, and Workflow).
 
 * [Prerequisites](#prerequisites)
-* [Uninstalling Lightning)(#uninstalling-lightning)
+* [Uninstalling Lightning](#uninstalling-lightning)
 * [What is this doing?](#what-is-this-doing)
 * [Example composer.json configuration](#example-composerjson-configuration)
 * [Decoupling a sub-profile from Lightning](#decoupling-a-sub-profile-from-lightning)
