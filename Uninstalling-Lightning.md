@@ -39,12 +39,12 @@ The automated uninstall tool does the following steps, all of which are required
 * Install the profile_switcher module.
 * Use `drush switch:profile` to change the site to the Minimal profile. This modifies the `core.extension` config and the database.
 * Modify the project-level `composer.json` (the location of which is automatically detected) with the following changes, as seen in "Example `composer.json` configuration" below. Note that existing configuration should be respected as these changes are made:
-  * Ensures that all of Lightning's direct dependencies are added.
-  * Ensures that Lightning's required repositories are added.
-  * Adds patches that are brought in by Lightning.
-  * Ensures that the `cweagans/composer-patches` plugin is configured correctly.
-  * Ensures that the `composer/installers` plugin is configured correctly and has all the required paths.
-  * Ensures that the `drupal/core-composer-scaffold` plugin, if in use, is configured correctly.
+  * Ensure that all of Lightning's direct dependencies are added.
+  * Ensure that Lightning's required repositories are added.
+  * Add patches that are brought in by Lightning.
+  * Ensure that the `cweagans/composer-patches` plugin is configured correctly.
+  * Ensure that the `composer/installers` plugin is configured correctly and has all the required paths.
+  * Ensure that the `drupal/core-composer-scaffold` plugin, if in use, is configured correctly.
 * Uninstall profile_switcher.
 
 ## Example `composer.json` configuration
