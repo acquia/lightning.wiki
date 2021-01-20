@@ -1,5 +1,14 @@
+## 5.1.1
+* Security updated Drupal core to 9.1.3.
+* Fixed a minor bug where composer.json did not explicitly declare compatibility with Drush 10.
+* Removed deprecated code and services.
+
 ## 5.1.0
 * Updated Drupal core to 9.1.0.
+
+## 5.0.4
+* Security updated Drupal core to 9.0.11.
+* Fixed a minor bug where composer.json did not explicitly declare compatibility with Drush 10.
 
 ## 5.0.3
 * Security updated Drupal core to 9.0.9.
@@ -49,6 +58,11 @@
   * Lightning Media no longer includes Libraries API as a dependency.
   * Updated DropzoneJS to 2.1.
   * Updated Entity Browser to 2.3.
+
+## 4.1.10
+* Security updated Drupal core to 8.9.13.
+* Dropped support for Drupal 8.8.x.
+* Fixed a minor bug where composer.json did not explicitly declare compatibility with Drush 10.
 
 ## 4.1.9
 * Security updated Drupal core to 8.8.12.
@@ -168,6 +182,11 @@
 * Security updated Lightning Core to 4.1.0, which updates Drupal core to 8.7.1. (SA-CORE-2019-07)
 * Updated Lightning Layout to 2.0.0, which:
   * Uses Layout Builder in place of Panels and Panelizer. However, both modules are still shipped with Lightning Layout, allowing you to migrate your layouts to Layout Builder manually as needed. An automated migration path will eventually be introduced, but until then, any Panelizer/Panels layouts you have should continue to work as before. (Issue #2952620)
+
+## 3.4.9
+* Security updated Drupal core to 8.9.13.
+* Dropped support for Drupal 8.8.x.
+* Fixed a minor bug where composer.json did not explicitly declare compatibility with Drush 10.
 
 ## 3.4.8
 * Security updated Drupal core to 8.8.12.
