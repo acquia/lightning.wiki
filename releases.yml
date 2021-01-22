@@ -35,6 +35,9 @@ releases:
   '5.0.0-alpha1':
     drupal_version: 5.0.0-alpha1
     has_manual_updates: false
+  '4.1.11':
+    drupal_version: 8.x-4.111
+    has_manual_updates: false
   '4.1.10':
     drupal_version: 8.x-4.110
     has_manual_updates: false
@@ -96,6 +99,9 @@ releases:
     has_manual_updates: false
   '4.0.0':
     drupal_version: 8.x-4.000
+    has_manual_updates: false
+  '3.4.10':
+    drupal_version: 8.x-3.410
     has_manual_updates: false
   '3.4.9':
     drupal_version: 8.x-3.409
