@@ -1,3 +1,12 @@
+## 4.5.0
+* Updated Media Entity Twitter 2.5 and worked around a bug it caused. (Issue #3191500)
+* The revision UI will no longer be shown on media entity forms by default. (Issue #3067814)
+* The URL alias field will no longer be shown on media entity forms by default. (Issue #3067814)
+* Fixed a PHP notice that could occur when uploading files in the media browser. (Issue #3113656)
+* Removed the H1 tag from the rich_text format. (Issue #2984633)
+* Fixed a bug where bulk-uploaded files were not assigned an owner. (Issue #3179758)
+* Fixed a pre-existing configuration exception that could occur in certain situations. (Issue #2943589)
+
 ## 4.4.0
 * Fixed a bug that could occur when adding Instagram posts in the media browser by URL.
 
@@ -26,6 +35,19 @@
 * Lightning Media no longer includes Libraries API as a dependency.
 * Updated DropzoneJS to 2.1.
 * Updated Entity Browser to 2.3.
+
+## 3.20.0
+* Updated Media Entity Twitter 2.5 and worked around a bug it caused. (Issue #3191500)
+
+## 3.19.0
+* Updated Libraries API to 3.0-alpha6 and removed a patch that no longer applies.
+* Ensured that all shipped configuration has the same language code. (Issue #3094690)
+* The revision UI will no longer be shown on media entity forms by default. (Issue #3067814)
+* The URL alias field will no longer be shown on media entity forms by default. (Issue #3067814)
+* Fixed a PHP notice that could occur when uploading files in the media browser. (Issue #3113656)
+* Removed the H1 tag from the rich_text format. (Issue #2984633)
+* Fixed a bug where bulk-uploaded files were not assigned an owner. (Issue #3179758)
+* Fixed a pre-existing configuration exception that could occur in certain situations. (Issue #2943589)
 
 ## 3.18.0
 * Updated Media Entity Instagram to 3.x.
