@@ -1,6 +1,6 @@
-**THIS IS A WORK IN PROGRESS.** The instructions may not work as intended, and might leave your site in an unrecoverable state.
+**THIS IS STILL IN DEVELOPMENT.** You should back up your site's database and configuration before proceeding.
 
-This page explains how to migrate your site off of the Lightning (or Headless Lightning) profile. Once you finish this process, you will no longer be running the Lightning distribution, but you will still be using the individual Lightning components (API, Layout, Media, and Workflow), which you can either continue using, or migrate away from at your convenience.
+This page explains how to migrate your site off of the Lightning (or Headless Lightning) profile. Once you finish this process, you will no longer be running the Lightning distribution, but you **will** still be using the individual Lightning components (API, Layout, Media, and Workflow), which you can either continue using, or migrate away from at your convenience.
 
 * [Prerequisites](#prerequisites)
 * [Uninstalling Lightning](#uninstalling-lightning)
@@ -9,11 +9,11 @@ This page explains how to migrate your site off of the Lightning (or Headless Li
 * [Decoupling a sub-profile from Lightning](#decoupling-a-sub-profile-from-lightning)
 
 ## Prerequisites
-* Your site must use Composer to manage its code base and dependencies. Most Lightning sites will natively support Composer (including sites created with [Lightning Project](https://github.com/acquia/lightning-project) or [BLT Project](https://github.com/acquia/blt-project); if your site is Composer-ready, you should be able to add modules to your site with: `composer require drupal/MODULENAME`. If your site is NOT Composer-ready, you will need to convert it, using [Composerize Drupal](https://github.com/grasmash/composerize-drupal).
+* Your site must use Composer to manage its code base and dependencies. Most Lightning sites will natively support Composer (including sites created with [Lightning Project](https://github.com/acquia/lightning-project) or [BLT Project](https://github.com/acquia/blt-project); if your site is Composer-ready, you should be able to add modules to your site with: `composer require drupal/MODULENAME`. If your site is NOT Composer-ready, you will need to convert it, either manually or with a utility like [Composerize Drupal](https://github.com/grasmash/composerize-drupal).
 * [Drush](https://github.com/drush-ops/drush) 9.7 or later.
 
 ## Uninstalling Lightning
-This is the easiest way to uninstall Lightning using our automated uninstall tool, which is what these instructions cover. See "What is this doing?" below for more information about what actually happens under the hood.
+This is the easiest way to uninstall Lightning using our automated uninstall tool, which is what these instructions cover. See "[What is this doing?](#what-is-this-doing)" below for more information about what actually happens under the hood.
 
 1. Update to the latest version of Lightning for your major version line, the way you normally would, following any config export and deployment procedures. Specifically:
   * If you're using Lightning 3, use the latest 3.4.x version.
@@ -21,8 +21,8 @@ This is the easiest way to uninstall Lightning using our automated uninstall too
   * If you're using Lightning 5, use the latest 5.1.x version.
   * If you're using Headless Lightning, use the latest 1.9.x version.
 2. **If you're using BLT** and `drush status --fields=install-profile` reports that you're using the `lightning` profile, edit `blt/blt.yml` and change the `profile` key to `minimal`.
-3. Run `drush pm:uninstall lightning` to use the automated uninstall tool, which will ensure that Lightning can be uninstalled safely by making the necessary code and configuration changes. It may ask if you want to automatically decouple any sub-profiles of Lightning. You can accept the offer, or see "Decoupling a sub-profile from Lightning" below to do it manually.
-4. Export config, then commit all changes and deploy them to your hosting. At a minimum, you should expect to see changes in your project-level `composer.json` (see "Example `composer.json` configuration" below for more information on this) and `core.extension` config.
+3. Run `drush pm:uninstall lightning` to use the automated uninstall tool, which will ensure that Lightning can be uninstalled safely by making the necessary code and configuration changes. It may ask if you want to automatically decouple any sub-profiles of Lightning. You can accept the offer, or see "[Decoupling a sub-profile from Lightning](#decoupling-a-sub-profile-from-lightning)" below to do it manually.
+4. Export config, then commit all changes and deploy them to your hosting. At a minimum, you should expect to see changes in your project-level `composer.json` (see "[Example `composer.json` configuration](#example-composerjson-configuration)" below for more information on this) and `core.extension` config.
 5. Check that everything is still working properly after deployment. If so, you can physically remove Lightning from the code base:
 ```
 composer remove acquia/lightning drupal/profile_switcher --no-update
@@ -40,7 +40,7 @@ The automated uninstall tool does the following steps, all of which are required
 * Use `drush switch:profile` to change the site to the Minimal profile. This modifies the `core.extension` config and the database.
 * Modify the project-level `composer.json` (the location of which is automatically detected) with the following changes, as seen in "Example `composer.json` configuration" below. Note that existing configuration should be respected as these changes are made:
   * Ensure that all of Lightning's direct dependencies are added.
-  * Ensure that Lightning's required repositories are added.
+  * Ensure that Lightning's required package repositories (`packages.drupal.org/8` and `asset-packagist.org`) are added.
   * Add patches that are brought in by Lightning.
   * Ensure that the `cweagans/composer-patches` plugin is configured correctly.
   * Ensure that the `composer/installers` plugin is configured correctly and has all the required paths.
