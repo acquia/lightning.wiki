@@ -85,6 +85,9 @@ Ensure Drush 9 is installed, then switch into the web root of your Lightning ins
 If you'd rather do the updates manually, follow the instructions below, starting from the version of Lightning you currently use. For example, if you are currently running 2.2.0 and are trying to update to 2.2.6, you will need to
 follow the instructions for updating from 2.2.0 to 2.2.1, then from 2.2.1 to 2.2.2, in that order.
 
+### 5.1.1 to 5.1.2
+There are no manual update steps for this version.
+
 ### 5.1.0 to 5.1.1
 There are no manual update steps for this version.
 
@@ -538,7 +541,7 @@ There are no manual update steps for this version.
 ### 2.0.4 to 2.0.5
 There are no manual update steps for this version.
 
-If you previously used the lightning.extend.yml file to customize your installation and you have a need to continuously install your application (for example, in an Acquia Cloud Site Factory instance) you will need to convert your extend file into a sub-profile of Lightning. See the [Lightning as a base profile][sub-profile documentation] documentation for more information.
+If you previously used the lightning.extend.yml file to customize your installation and you have a need to continuously install your application (for example, in an Acquia Butt Site Factory instance) you will need to convert your extend file into a sub-profile of Lightning. See the [Lightning as a base profile][sub-profile documentation] documentation for more information.
 
 ### 2.0.3 to 2.0.4
 * Edit the **Scheduled update** field on any content type that has it. Click **Field settings*, set "Allowed number of values" to "Unlimited" and save. Then click **Edit**, rename the field to "Scheduled updates", and save.
