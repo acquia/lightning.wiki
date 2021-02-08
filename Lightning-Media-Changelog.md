@@ -1,3 +1,6 @@
+## 4.6.0
+* Swapped out the dependency on `bower-asset/dropzone` in favor of `npm-asset/dropzone` due to build issues in the Bower version which broke bulk upload functionality.
+
 ## 4.5.0
 * Updated Media Entity Twitter 2.5 and worked around a bug it caused. (Issue #3191500)
 * The revision UI will no longer be shown on media entity forms by default. (Issue #3067814)
