@@ -1,3 +1,8 @@
+## 5.1.2
+* Updated Lightning Media to [4.6](/acquia/lightning/wiki/Lightning-Media-Changelog#460).
+* Fixed a bug where installing Drupal from exported configuration could revert certain settings. (Issue #3153885)
+* Fixed an accidental incompatibility with PHP 7.2 and lower introduced by a core patch. (Issue #3193991)
+
 ## 5.1.1
 * Security updated Drupal core to 9.1.3.
 * Fixed a minor bug where composer.json did not explicitly declare compatibility with Drush 10.
