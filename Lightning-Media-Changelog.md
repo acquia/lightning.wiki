@@ -39,6 +39,9 @@
 * Updated DropzoneJS to 2.1.
 * Updated Entity Browser to 2.3.
 
+## 3.21.0
+* Swapped out the dependency on `bower-asset/dropzone` in favor of `npm-asset/dropzone` due to build issues in the Bower version which broke bulk upload functionality.
+
 ## 3.20.0
 * Updated Media Entity Twitter 2.5 and worked around a bug it caused. (Issue #3191500)
 
