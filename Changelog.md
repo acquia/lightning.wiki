@@ -1,3 +1,6 @@
+## 5.1.3
+* Fixed dependency conflicts with Acquia Connector. (Issue #3201531 and #3197216)
+
 ## 5.1.2
 * Updated Lightning Media to [4.6](/acquia/lightning/wiki/Lightning-Media-Changelog#460).
 * Fixed a bug where installing Drupal from exported configuration could revert certain settings. (Issue #3153885)
