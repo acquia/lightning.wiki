@@ -1,4 +1,4 @@
-**THIS PROCEDURE IS IN BETA.** It has been tested, but you should absolutely back up your site's database and configuration before proceeding!
+**THIS PROCEDURE IS IN BETA.** It has been tested, but the unexpected can always occur. You should _absolutely_ back up your site's database and configuration before proceeding!
 
 This page explains how to migrate your site off of the Lightning (or Headless Lightning) profile. Once you finish this process, you will no longer be running the Lightning distribution, but you **will** still be using the individual Lightning components (API, Layout, Media, and Workflow), which you can either continue using, or migrate away from at your convenience.
 
