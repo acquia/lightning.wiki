@@ -15,7 +15,7 @@ The uninstaller utility is already available in the most recent version of Light
 No! The uninstaller is available in the latest versions of Lightning 3, 4, and 5. You just need to update Lightning, using your normal process, to the latest minor version. If you're on Lightning 3.4, for example, you don't need to update to Lightning 4 or 5 to do the uninstall procedure.
 
 ### But wait, I'm using some of the features from Lightning's modules!
-Uninstalling Lightning will NOT remove or deactivate any of those features. They'll continue to operate on your site, just like all your other installed modules, and they'll receive bug fixes and security updates until at least Drupal 9's end-of-life in 2023. You can keep using and updating these Lightning modules as if they were any other module (because they are normal modules). You don't need the "full Lightning package" for them to work.
+Uninstalling Lightning will NOT remove or deactivate any of those features. They'll continue to operate on your site, just like all your other installed modules, and they'll receive bug fixes and security updates until at least Drupal 9's end-of-life in 2023. You can keep using and updating these Lightning modules as if they were any other module (because they _are_ normal modules). You don't need the "full Lightning package" for them to work.
 
 ### Can I just switch from Lightning to Acquia CMS?
 A direct migration path is not planned, because it would be dangerously complicated, with a high potential for data loss. It may be possible at some future time to install Acquia CMS into an existing Drupal site, but no plans exist for that yet. So, for now, it's not possible to migrate directly from Lightning to Acquia CMS.
