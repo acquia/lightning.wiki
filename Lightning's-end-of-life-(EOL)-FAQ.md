@@ -29,3 +29,7 @@ No direct migration path planned. For now, it's not possible to migrate directly
 ### What happens if I still haven't uninstalled Lightning by the EOL deadline?
 
 Nothing. Your site will continue to work. But you may start to miss updates to modules or Drupal core, including security updates, so you will have a higher potential for security issues.
+
+### Does uninstalling Lightning involve code changes?
+
+Yes, but in most cases the changes are minimal, and most of them can be handled automatically by our uninstall utility. [See the documentation for more information.](https://github.com/acquia/lightning/wiki/Uninstalling-Lightning)
