@@ -25,3 +25,7 @@ Uninstalling Lightning Profile will NOT remove or deactivate any of those featur
 ### Can I just switch from Lightning to Acquia CMS?
 
 No direct migration path planned. For now, it's not possible to migrate directly from Lightning to Acquia CMS.
+
+### What happens if I still haven't uninstalled Lightning by the EOL deadline?
+
+Nothing. Your site will continue to work. But you may start to miss updates to modules or Drupal core, including security updates, so you will have a higher potential for security issues.
