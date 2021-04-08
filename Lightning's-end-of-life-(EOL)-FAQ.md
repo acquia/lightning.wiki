@@ -20,7 +20,7 @@ No! The uninstaller is available in the latest versions of Lightning 3, 4, and 5
 
 ### But wait, I'm using some of the features from Lightning's modules!
 
-Uninstalling Lightning Profile will NOT remove or deactivate any of those features because they are provided by Lightning components (e.g., Lightning Workflow, Lightning Media, etc.). Lightning's components are not be being EOLed at this time. They'll continue to operate on your site, just like all your other installed modules, and they'll receive bug fixes and security updates until at least Drupal 9's end-of-life in 2023. You can keep using and updating these Lightning modules as if they were any other module (because they _are_ normal modules). You don't need the "full Lightning package" for them to work.
+Uninstalling the Lightning profile will NOT remove or deactivate any of those features because they are provided by Lightning components (e.g., Lightning Workflow, Lightning Media, etc.), which are _not_ being EOLed at this time. They'll continue to operate on your site, just like all your other installed modules, and they'll receive bug fixes and security updates until at least Drupal 9's end-of-life in 2023. You can keep using and updating these Lightning modules as if they were any other module (because they _are_ normal modules). You don't need the "full Lightning package" for them to work.
 
 ### Can I just switch from Lightning to Acquia CMS?
 
