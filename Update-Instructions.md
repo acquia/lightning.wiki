@@ -85,6 +85,9 @@ Ensure Drush 9 is installed, then switch into the web root of your Lightning ins
 If you'd rather do the updates manually, follow the instructions below, starting from the version of Lightning you currently use. For example, if you are currently running 2.2.0 and are trying to update to 2.2.6, you will need to
 follow the instructions for updating from 2.2.0 to 2.2.1, then from 2.2.1 to 2.2.2, in that order.
 
+### 5.1.3 to 5.1.4
+There are no manual update steps for this version.
+
 ### 5.1.2 to 5.1.3
 There are no manual update steps for this version.
 
