@@ -70,6 +70,10 @@
   * Updated DropzoneJS to 2.1.
   * Updated Entity Browser to 2.3.
 
+## 4.1.12
+* Fixed a bug in the uninstaller related to Headless Lightning.
+* Updated Lightning Media to 3.21 or 4.6.
+
 ## 4.1.11
 * Fixed an accidental incompatibility with PHP 7.2 and lower introduced by a core patch. (Issue #3193991)
 
