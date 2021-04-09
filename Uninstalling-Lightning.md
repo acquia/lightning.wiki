@@ -13,7 +13,7 @@ This page explains how to migrate your site off of the Lightning (or Headless Li
 * [Drush](https://github.com/drush-ops/drush) 9.7 or later.
 
 ## Uninstalling Lightning
-The easiest way to uninstall Lightning using our automated uninstall tool, which is what these instructions cover. See "[What is this doing?](#what-is-this-doing)" below for more information about what actually happens under the hood.
+The easiest way to uninstall Lightning is to use our automated uninstall tool, which is what these instructions cover. See "[What is this doing?](#what-is-this-doing)" below for more information about what actually happens under the hood.
 
 1. Update to the latest version of Lightning for your major version line, the way you normally would, following any config export and deployment procedures. Specifically:
   * If you're using Lightning 3, use the latest 3.4.x version.
