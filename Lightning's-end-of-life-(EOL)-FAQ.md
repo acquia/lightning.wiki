@@ -6,11 +6,11 @@ You can absolutely update to Drupal 9! Lightning 5, released in summer of 2020, 
 
 ### So what does "end-of-life with Drupal 8" mean?
 
-It means that, when Drupal 8 reaches its EOL in November 2021, we're going to stop releasing updates for Lightning Profile, including security updates. We won't be updating any version of Lightning Profile 3, 4, or 5.
+It means that, when Drupal 8 reaches its EOL in November 2021, we're going to stop releasing updates for the Lightning profile, including security updates. We won't be updating any version of the Lightning 3, 4, or 5.
 
-### How should I prepare for Lightning Profile's EOL?
+### How should I prepare for the Lightning profile's EOL?
 
-You should ask your development team to uninstall Lightning Profile, using [the process documented here](https://github.com/acquia/lightning/wiki/Uninstalling-Lightning). The process will remove your site's dependency on Lightning without affecting your site's look or functionality in any way. Once it's done, you'll be able to update Drupal core and contributed modules without waiting for a new version of Lightning Profile.
+You should ask your development team to uninstall the Lightning profile, using [the process documented here](https://github.com/acquia/lightning/wiki/Uninstalling-Lightning). The process will remove your site's dependency on Lightning without affecting your site's look or functionality in any way. Once it's done, you'll be able to update Drupal core and contributed modules without waiting for a new version of Lightning.
 
 The uninstaller utility is already available in the most recent version of Lightning, so if you'd prefer to uninstall it now, we encourage you to do that. [See the documentation for more information.](https://github.com/acquia/lightning/wiki/Uninstalling-Lightning)
 
