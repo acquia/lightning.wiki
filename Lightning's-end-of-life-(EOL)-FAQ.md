@@ -6,7 +6,7 @@ You can absolutely update to Drupal 9! Lightning 5, released in summer of 2020, 
 
 ### So what does "end-of-life with Drupal 8" mean?
 
-It means that, when Drupal 8 reaches its EOL in November 2021, we're going to stop releasing updates for the Lightning profile, including security updates. We won't be updating any version of the Lightning 3, 4, or 5.
+It means that, when Drupal 8 reaches its EOL in November 2021, we're going to stop releasing updates for the Lightning profile, including security updates. We won't be updating any version of Lightning 3, 4, or 5. (Note that this applies only to the installation profile; the individual Lightning components will continue to receive security updates and bug fixes.)
 
 ### How should I prepare for the Lightning profile's EOL?
 
