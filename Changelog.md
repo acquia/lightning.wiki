@@ -1,3 +1,6 @@
+## 5.1.4
+* Fixed a bug in the uninstaller related to Headless Lightning.
+
 ## 5.1.3
 * Fixed dependency conflicts with Acquia Connector. (Issue #3201531 and #3197216)
 
