@@ -1,5 +1,7 @@
 So you're a Lightning user and you've heard that Lightning will reach its end-of-life (EOL) November 2021. We've tried to make the path forward as straightforward and painless and possible; this page aims to answer some questions you may have.
 
+If you're an Acquia customer, see also the [official version of this FAQ](https://support.acquia.com/hc/en-us/articles/1500006393601-Frequently-Asked-Questions-FAQ-regarding-End-of-Support-for-Acquia-Lightning).
+
 ### Does this mean I can't update to Drupal 9??
 
 You can absolutely update to Drupal 9! Lightning 5, released in summer of 2020, runs on Drupal 9. If you're currently using Lightning, you can update to Lightning 5, which will also update you to Drupal 9.
