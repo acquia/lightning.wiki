@@ -298,3 +298,6 @@ The automated uninstall tool does the following steps, all of which are required
   * Copy the contents of the `install` and `themes` lists from Lightning's info file, into the sub-profile's `install` and `themes` lists. Remove any items from those lists which appear in the sub-profile's `exclude` list.
   * If the sub-profile has a `dependencies` list, ensure that `lightning` is not in it.
 2. Copy all the files from Lightning's `config/install` and `config/optional` directories into the sub-profile's `config/optional` directory. If any of those files are already overridden by the sub-profile, the sub-profile's versions should "win".
+3. Remove the `exclude` list (this step is optional, but the list is no longer needed).
+
+If you have a sub-profile whose parent is Headless Lightning, the process to decouple it is essentially the same. Simply replace `lightning` with `headless_lightning` in the instructions above, and copy the appropriate files and information from Headless Lightning instead of Lightning. (Note that you'll need to be using Headless Lightning 1.9.x for this to be successful.)
