@@ -58,18 +58,17 @@ The automated uninstall tool does the following steps, all of which are required
     "require": {
         "ext-dom": "*",
         "cweagans/composer-patches": "^1.7",
-        "drupal/acquia_connector": "^2.0-rc1",
-        "drupal/core": "~9.1.0",
+        "drupal/acquia_connector": "^1.24-rc3 || ^2.0-rc1 || ^3",
+        "drupal/core": "~9.1.3",
         "drupal/inline_entity_form": "^1.0-rc7",
         "drupal/lightning_api": "^4.6",
         "drupal/lightning_core": "^5",
         "drupal/lightning_layout": "^2.9",
-        "drupal/lightning_media": "^4.4",
+        "drupal/lightning_media": "^4.6",
         "drupal/lightning_workflow": "^3.16",
         "drupal/page_manager": "^4.0-beta6",
         "drupal/panelizer": "^5.0-beta3",
         "drupal/pendo": "^1@alpha",
-        "drupal/profile_switcher": "^1.0-alpha5",
         "drupal/search_api": "^1.17"
     },
     "extra": {
@@ -110,7 +109,7 @@ The automated uninstall tool does the following steps, all of which are required
             "drupal/core": {
                 "2869592 - Disabled update module shouldn't produce a status report warning": "https://www.drupal.org/files/issues/2020-02-07/2869592-remove-update-warning-34.patch",
                 "[subprofile support] 1356276 - Allow profiles to define a base/parent profile and load them in the correct order / 2914389 - Allow profiles to exclude dependencies of their parent": "https://www.drupal.org/files/issues/2020-12-15/3143958-6-subprofile-support-9.1.x.patch",
-                "REMOVE: Allow installation profile to be changed from Lightning during config sync": "https://www.drupal.org/files/issues/2021-01-07/3143958-9-change-profile-config-sync-9.1.x.patch"
+                "REMOVE: Allow installation profile to be changed from Lightning during config sync": "https://www.drupal.org/files/issues/2021-01-21/3143958-12-change-profile-config-sync-9.1.x.patch"
             }
         },
         "patches-ignore": {
@@ -141,12 +140,12 @@ The automated uninstall tool does the following steps, all of which are required
         "ext-dom": "*",
         "cweagans/composer-patches": "^1.6",
         "drupal/acquia_connector": "*",
-        "drupal/core": "~8.9.10",
+        "drupal/core": "~8.9.13",
         "drupal/libraries": "^3.0",
         "drupal/lightning_api": "^4.4",
         "drupal/lightning_core": "^5.2",
         "drupal/lightning_layout": "^2.6",
-        "drupal/lightning_media": "^3.14 || ^4.1",
+        "drupal/lightning_media": "^3.21 || ^4.6",
         "drupal/lightning_workflow": "^3.14"
     },
     "extra": {
@@ -185,8 +184,8 @@ The automated uninstall tool does the following steps, all of which are required
         "patches": {
             "drupal/core": {
                 "2869592 - Disabled update module shouldn't produce a status report warning": "https://www.drupal.org/files/issues/2020-02-07/2869592-remove-update-warning-34.patch",
-                "[subprofile support] 1356276 - Allow profiles to define a base/parent profile and load them in the correct order": "https://www.drupal.org/files/issues/2019-11-05/1356276-531-8.8.x-4.patch",
-                "[subprofile support] 2914389 - Allow profiles to exclude dependencies of their parent": "https://www.drupal.org/files/issues/2018-07-09/2914389-8-do-not-test.patch"
+                "[subprofile support] 1356276 - Allow profiles to define a base/parent profile and load them in the correct order / 2914389 - Allow profiles to exclude dependencies of their parent": "https://www.drupal.org/files/issues/2021-01-14/3143958-11-subprofile-support-8.9.x.patch",
+                "REMOVE: Allow installation profile to be changed from Lightning during config sync": "https://www.drupal.org/files/issues/2021-01-21/3143958-12-change-profile-config-sync-9.1.x.patch"
             }
         },
         "patches-ignore": {
@@ -219,12 +218,12 @@ The automated uninstall tool does the following steps, all of which are required
         "ext-dom": "*",
         "cweagans/composer-patches": "^1.6.4",
         "drupal/acquia_connector": "*",
-        "drupal/core": "~8.9.10",
+        "drupal/core": "~8.9.13",
         "drupal/libraries": "^3.0",
         "drupal/lightning_api": "^4.1",
         "drupal/lightning_core": "^5.2",
         "drupal/lightning_layout": "^1.8",
-        "drupal/lightning_media": "^3.8 || ^4.1",
+        "drupal/lightning_media": "^3.21 || ^4.6",
         "drupal/lightning_workflow": "^3.6"
     },
     "extra": {
@@ -262,9 +261,9 @@ The automated uninstall tool does the following steps, all of which are required
         },
         "patches": {
             "drupal/core": {
-                "2869592 - Disabled update module shouldn't produce a status report warning": "https://www.drupal.org/files/issues/2869592-remove-update-warning-7.patch",
-                "1356276 - Allow profiles to define a base/parent profile and load them in the correct order": "https://www.drupal.org/files/issues/2019-11-05/1356276-531-8.8.x-4.patch",
-                "2914389 - Allow profiles to exclude dependencies of their parent": "https://www.drupal.org/files/issues/2018-07-09/2914389-8-do-not-test.patch"
+                "2869592 - Disabled update module shouldn't produce a status report warning": "https://www.drupal.org/files/issues/2020-02-07/2869592-remove-update-warning-34.patch",
+                "[subprofile support] 1356276 - Allow profiles to define a base/parent profile and load them in the correct order / 2914389 - Allow profiles to exclude dependencies of their parent": "https://www.drupal.org/files/issues/2021-01-14/3143958-11-subprofile-support-8.9.x.patch",
+                "REMOVE: Allow installation profile to be changed from Lightning during config sync": "https://www.drupal.org/files/issues/2021-01-21/3143958-12-change-profile-config-sync-9.1.x.patch"
             }
         },
         "patches-ignore": {
