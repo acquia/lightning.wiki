@@ -293,7 +293,7 @@ The automated uninstall tool does the following steps, all of which are required
 ```
 
 ### Headless Lightning 1.9.x
-```
+```json
 {
     "require": {
         "acquia/headless_lightning": "dev-eol",
