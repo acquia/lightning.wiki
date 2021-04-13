@@ -290,6 +290,87 @@ The automated uninstall tool does the following steps, all of which are required
 }
 ```
 
+### Headless Lightning 1.9.x
+```
+{
+    "require": {
+        "acquia/headless_lightning": "dev-eol",
+        "ext-dom": "*",
+        "cweagans/composer-patches": "^1.6.4",
+        "drupal/acquia_connector": "^1.24-rc3 || ^2.0-rc1 || ^3",
+        "drupal/core": "~9.1.3",
+        "drupal/inline_entity_form": "^1.0-rc7",
+        "drupal/lightning_api": "^4.6",
+        "drupal/lightning_core": "^5",
+        "drupal/lightning_layout": "^2.9",
+        "drupal/lightning_media": "^4.6",
+        "drupal/lightning_workflow": "^3.16",
+        "drupal/page_manager": "^4.0-beta6",
+        "drupal/panelizer": "^5.0-beta3",
+        "drupal/pendo": "^1@alpha",
+        "drupal/search_api": "^1.17"
+    },
+    "extra": {
+        "composer-exit-on-patch-failure": true,
+        "drupal-scaffold": {
+            "file-mapping": {
+                "[project-root]/.editorconfig": false,
+                "[project-root]/.gitattributes": false,
+                "[web-root]/.csslintrc": false,
+                "[web-root]/INSTALL.txt": false,
+                "[web-root]/example.gitignore": false,
+                "[web-root]/modules/README.txt": false,
+                "[web-root]/profiles/README.txt": false,
+                "[web-root]/robots.txt": false,
+                "[web-root]/sites/README.txt": false,
+                "[web-root]/themes/README.txt": false,
+                "[web-root]/web.config": false
+            },
+            "locations": {
+                "web-root": "docroot/"
+            }
+        },
+        "enable-patching": true,
+        "installer-paths": {
+            "docroot/core": [
+                "type:drupal-core"
+            ],
+            "docroot/libraries/{$name}": [
+                "type:drupal-library",
+                "type:bower-asset",
+                "type:npm-asset"
+            ],
+            "docroot/modules/contrib/{$name}": [
+                "type:drupal-module"
+            ],
+            "docroot/profiles/contrib/{$name}": [
+                "type:drupal-profile"
+            ],
+            "docroot/themes/contrib/{$name}": [
+                "type:drupal-theme"
+            ]
+        },
+        "installer-types": [
+            "bower-asset",
+            "npm-asset"
+        ],
+        "patchLevel": {
+            "drupal/core": "-p2"
+        }
+    },
+    "repositories": {
+        "drupal": {
+            "type": "composer",
+            "url": "https://packages.drupal.org/8"
+        },
+        "asset-packagist": {
+            "type": "composer",
+            "url": "https://asset-packagist.org"
+        }
+    }
+}
+```
+
 ## Decoupling a sub-profile from Lightning
 **ADVANCED.** This describes how to manually modify a sub-profile so that it no longer has a dependency on Lightning. This information is provided for reference; the `drush pm:uninstall lightning` command can make these changes automatically.
 
