@@ -13,7 +13,7 @@ Additional background information may be found at the [FAQ about Lightning's end
 ## Prerequisites
 * Your site must use Composer to manage its code base and dependencies. Most Lightning sites will natively support Composer (including sites created with [Lightning Project](https://github.com/acquia/lightning-project) or [BLT Project](https://github.com/acquia/blt-project)); if your site is Composer-ready, you should be able to add modules to your site with: `composer require drupal/MODULENAME`. If your site is NOT Composer-ready, you will need to convert it, either manually or with a utility like [Composerize Drupal](https://github.com/grasmash/composerize-drupal).
 * [Drush](https://github.com/drush-ops/drush) 9.7 or later.
-* The `extension_discovery_scan_tests` option in your site's `settings.php` (or one of the files included by it) should be set to `FALSE`. This is already the case for most sites, but may be an issue in development environments. If the uninstaller raises an error like "The profile lightning_extender does not exist.", this is a likely culprit.
+* The `extension_discovery_scan_tests` option in your site's `settings.php` (or one of the files included by it) should be set to `FALSE`. This is already the case for most sites, but may be an issue in development environments. If the uninstaller raises an error along the lines of "The profile lightning_extender does not exist", this is a likely culprit.
 
 ## Uninstalling Lightning
 The easiest way to uninstall Lightning is to use our automated uninstall tool, which is what these instructions cover. See "[What is this doing?](#what-is-this-doing)" below for more information about what actually happens under the hood.
