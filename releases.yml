@@ -1,4 +1,7 @@
 releases:
+  '5.2.0':
+    drupal_version: 5.2.0
+    has_manual_updates: false
   '5.1.8':
     drupal_version: 5.1.8
     has_manual_updates: false
