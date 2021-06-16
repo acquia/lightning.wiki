@@ -1,3 +1,7 @@
+## 5.2.0
+* Updated Drupal core to 9.2.
+* Updated Lightning Core to 5.8.
+
 ## 5.1.8
 * Updated Drupal core to 9.1.10.
 
