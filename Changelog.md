@@ -1,3 +1,6 @@
+## 5.1.8
+* Updated Drupal core to 9.1.10.
+
 ## 5.1.7
 * Security updated Drupal core to 9.1.9.
 
