@@ -1,6 +1,12 @@
 releases:
+  '5.2.1':
+    drupal_version: 5.2.1
+    has_manual_updates: false
   '5.2.0':
     drupal_version: 5.2.0
+    has_manual_updates: false
+  '5.1.9':
+    drupal_version: 5.1.9
     has_manual_updates: false
   '5.1.8':
     drupal_version: 5.1.8
@@ -61,6 +67,9 @@ releases:
     update_instructions: 'https://github.com/acquia/lightning/wiki/Update-Instructions#414-343-to-500-beta1'
   '5.0.0-alpha1':
     drupal_version: 5.0.0-alpha1
+    has_manual_updates: false
+  '4.1.16':
+    drupal_version: 8.x-4.116
     has_manual_updates: false
   '4.1.15':
     drupal_version: 8.x-4.115
@@ -138,6 +147,9 @@ releases:
     has_manual_updates: false
   '4.0.0':
     drupal_version: 8.x-4.000
+    has_manual_updates: false
+  '3.4.15':
+    drupal_version: 8.x-3.415
     has_manual_updates: false
   '3.4.14':
     drupal_version: 8.x-3.414
