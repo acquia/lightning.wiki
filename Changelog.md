@@ -1,9 +1,15 @@
+## 5.2.2
+* Security updated Drupal core to 9.2.4.
+
 ## 5.2.1
 * Security updated Drupal core to 9.2.2.
 
 ## 5.2.0
 * Updated Drupal core to 9.2.
 * Updated Lightning Core to 5.8.
+
+## 5.1.10
+* Security updated Drupal core to 9.1.18.
 
 ## 5.1.9
 * Security updated Drupal core to 9.1.11.
@@ -95,6 +101,9 @@
   * Lightning Media no longer includes Libraries API as a dependency.
   * Updated DropzoneJS to 2.1.
   * Updated Entity Browser to 2.3.
+
+## 4.1.17
+* Security updated Drupal core to 8.9.18.
 
 ## 4.1.16
 * Security updated Drupal core to 8.9.17.
@@ -239,6 +248,9 @@
 * Security updated Lightning Core to 4.1.0, which updates Drupal core to 8.7.1. (SA-CORE-2019-07)
 * Updated Lightning Layout to 2.0.0, which:
   * Uses Layout Builder in place of Panels and Panelizer. However, both modules are still shipped with Lightning Layout, allowing you to migrate your layouts to Layout Builder manually as needed. An automated migration path will eventually be introduced, but until then, any Panelizer/Panels layouts you have should continue to work as before. (Issue #2952620)
+
+## 3.4.16
+* Security updated Drupal core to 8.9.18.
 
 ## 3.4.15
 * Security updated Drupal core to 8.9.17.
