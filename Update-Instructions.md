@@ -85,13 +85,19 @@ Ensure Drush 9 is installed, then switch into the web root of your Lightning ins
 If you'd rather do the updates manually, follow the instructions below, starting from the version of Lightning you currently use. For example, if you are currently running 2.2.0 and are trying to update to 2.2.6, you will need to
 follow the instructions for updating from 2.2.0 to 2.2.1, then from 2.2.1 to 2.2.2, in that order.
 
+### 5.2.2 to 5.2.3
+There are no manual update steps for this version.
+
 ### 5.2.1 to 5.2.2
 There are no manual update steps for this version.
 
 ### 5.2.0 to 5.2.1
 There are no manual update steps for this version.
 
-### 5.1.10 to 5.2.0
+### 5.1.11 to 5.2.0
+There are no manual update steps for this version.
+
+### 5.1.10 to 5.1.11
 There are no manual update steps for this version.
 
 ### 5.1.9 to 5.1.10
@@ -162,6 +168,9 @@ https://www.drupal.org/node/3138575 for more information before updating.
 * Lightning 5 **does not include the Libraries API module**, because it will not be ported to Drupal 9. If you are using it, you will need to either copy or fork it into your project directly, or drop your usage of it. The most common usage of Libraries API -- finding the location of an asset library -- has been moved into core. See https://www.drupal.org/node/3099614 for more information.
 * This release effectively deprecates Panelizer support in Lightning. Lightning 5 **requires Panelizer 5, which implements a migration path to Layout Builder**. You can do the migration at your own pace; in the interim, existing Panelizer layouts will continue to work, but default layouts will be read-only. More information is available at http://lightning.acquia.com/blog/how-migrate-panelizer-layout-builder.
 * This release **includes Lightning Media 4, which uses the core Media Library module instead of Entity Browser** for certain things (Entity Browser is still used for image fields), and the core oEmbed system instead of Video Embed Field. Video Embed Field is still included to support existing sites, but will be removed as a dependency from Lightning Media 5. (Lightning Media will warn you about this.)
+
+### 4.1.17 to 4.1.18
+There are no manual update steps for this version.
 
 ### 4.1.16 to 4.1.17
 There are no manual update steps for this version.
@@ -239,6 +248,9 @@ There are no manual update steps for this version.
 There are no manual update steps for this version.
 
 ### 4.0.0 to 4.0.1
+There are no manual update steps for this version.
+
+### 3.4.16 to 3.4.17
 There are no manual update steps for this version.
 
 ### 3.4.15 to 3.4.16
