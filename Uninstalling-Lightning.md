@@ -20,9 +20,9 @@ Additional background information may be found at the [FAQ about Lightning's end
 The easiest way to uninstall Lightning is to use our automated uninstall tool, which is what these instructions cover. See "[What is this doing?](#what-is-this-doing)" below for more information about what actually happens under the hood.
 
 1. Update to the latest version of Lightning for your major version line, the way you normally would, following any config export and deployment procedures. Specifically:
-  * If you're using Lightning 3, use the latest 3.4.x version.
-  * If you're using Lightning 4, use the latest 4.1.x version.
-  * If you're using Lightning 5, use the latest 5.2.x version.
+  * If you're using Lightning 3, use 3.4.18 (8.x-3.418).
+  * If you're using Lightning 4, use 4.1.19 (8.x-4.119).
+  * If you're using Lightning 5, use 5.2.4.
   * If you're using Headless Lightning, use the latest 1.9.x version.
 2. **If you're using BLT** and `drush status --fields=install-profile` reports that you're directly using the `lightning` or `headless_lightning` profiles, edit `blt/blt.yml` and change the `profile` key to `minimal`. Do NOT do this if you're using a sub-profile of Lightning or Headless Lightning.
 3. Run `drush pm:uninstall lightning` to use the automated uninstall tool, which will ensure that Lightning can be uninstalled safely by making the necessary code and configuration changes. If you're using a sub-profile of Lightning, you can allow the uninstaller to decouple all sub-profiles automatically by answering the prompt, or see "[Decoupling a sub-profile from Lightning](#decoupling-a-sub-profile-from-lightning)" below to do it manually (all sub-profiles, in use or not, **must** be decoupled from Lightning before you continue). **IMPORTANT:** If you're using Headless Lightning or a sub-profile of it, run `drush pm:uninstall headless_lightning` BEFORE running `drush pm:uninstall lightning`.
