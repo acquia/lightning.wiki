@@ -1,3 +1,6 @@
+## 5.2.4
+* Uninstaller will now automatically remove `lightning_install`.
+
 ## 5.2.3
 * Security updated Drupal core to 9.2.6.
 
@@ -10,6 +13,9 @@
 ## 5.2.0
 * Updated Drupal core to 9.2.
 * Updated Lightning Core to 5.8.
+
+## 5.1.12
+* Uninstaller will now automatically remove `lightning_install`.
 
 ## 5.1.11
 * Security updated Drupal core to 9.1.13.
@@ -107,6 +113,9 @@
   * Lightning Media no longer includes Libraries API as a dependency.
   * Updated DropzoneJS to 2.1.
   * Updated Entity Browser to 2.3.
+
+## 4.1.9
+* Uninstaller will now automatically remove `lightning_install`.
 
 ## 4.1.18
 * Security updated Drupal core to 8.9.19.
@@ -257,6 +266,9 @@
 * Security updated Lightning Core to 4.1.0, which updates Drupal core to 8.7.1. (SA-CORE-2019-07)
 * Updated Lightning Layout to 2.0.0, which:
   * Uses Layout Builder in place of Panels and Panelizer. However, both modules are still shipped with Lightning Layout, allowing you to migrate your layouts to Layout Builder manually as needed. An automated migration path will eventually be introduced, but until then, any Panelizer/Panels layouts you have should continue to work as before. (Issue #2952620)
+
+## 3.4.18
+* Uninstaller will now automatically remove `lightning_install`.
 
 ## 3.4.17
 * Security updated Drupal core to 8.9.19.
