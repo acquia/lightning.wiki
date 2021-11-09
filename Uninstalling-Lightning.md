@@ -28,7 +28,7 @@ The easiest way to uninstall Lightning is to use our automated uninstall tool, w
 3. Run `drush pm:uninstall lightning` to use the automated uninstall tool, which will ensure that Lightning can be uninstalled safely by making the necessary code and configuration changes. If you're using a sub-profile of Lightning, you can allow the uninstaller to decouple all sub-profiles automatically by answering the prompt, or see "[Decoupling a sub-profile from Lightning](#decoupling-a-sub-profile-from-lightning)" below to do it manually (all sub-profiles, in use or not, **must** be decoupled from Lightning before you continue). **IMPORTANT:** If you're using Headless Lightning or a sub-profile of it, run `drush pm:uninstall headless_lightning` BEFORE running `drush pm:uninstall lightning`.
 4. Export config, then commit all changes and deploy them to your production environment. At a minimum, you should expect to see changes in your project-level `composer.json` (see "[Example `composer.json` configuration](#example-composerjson-configuration)" below for more information on this) and `core.extension` config.
 
-**IMPORTANT:** The remaining steps should be deployed to production **after** database updates have been made and configuration has been imported successfully.
+**IMPORTANT:** The remaining steps should be deployed to production **after** database updates have been made and configuration has been imported successfully. At this point, `acquia/lightning` should still be listed in your `composer.json`. If it isn't, you are likely to get errors!
 
 5. Check that everything is still working properly after deployment. If so, you can physically remove Lightning from the code base:
 ```
